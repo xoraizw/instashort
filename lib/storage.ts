@@ -1,7 +1,11 @@
 import { promises as fs } from "fs";
 import path from "path";
 
-const STORAGE_DIR = path.join(process.cwd(), "storage");
+// Storage lives under /public so it serves directly from Next's static asset
+// pipeline (and from Vercel's CDN in the read-only demo deploy). That means we
+// never proxy media through an /api/file route — URLs like /storage/.../x.mp4
+// resolve straight to the static file.
+const STORAGE_DIR = path.join(process.cwd(), "public", "storage");
 
 export function rawDir(propertyId: string) {
   return path.join(STORAGE_DIR, "properties", propertyId, "raw");
@@ -43,6 +47,6 @@ export async function readRawAsset(propertyId: string, filename: string): Promis
   return fs.readFile(path.join(rawDir(propertyId), filename));
 }
 
-export function rawAssetUrl(propertyId: string, filename: string) {
-  return `/api/file/${propertyId}/raw/${encodeURIComponent(filename)}`;
-}
+// URL helpers live in lib/asset-urls.ts (client-safe, no `fs` import).
+// Re-exported here so existing server-side imports keep working.
+export { rawAssetUrl, clipUrl, finalVideoUrl } from "./asset-urls";

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { listProperties } from "@/lib/db";
 import { formatUsd } from "@/lib/cost";
+import { finalVideoUrl } from "@/lib/storage";
 import { FinalVideo, Property } from "@/lib/types";
 
 export const dynamic = "force-dynamic";
@@ -172,7 +173,7 @@ export default async function DashboardPage() {
                       </td>
                       <td className="pr-6 py-3.5 text-right">
                         <a
-                          href={`/api/file/${property.id}/final/${encodeURIComponent(video.filename)}`}
+                          href={finalVideoUrl(property.id, video.filename)}
                           className="font-mono text-[10px] uppercase tracking-[0.22em] text-ink-dim hover:text-accent transition-colors"
                           target="_blank"
                           rel="noreferrer"

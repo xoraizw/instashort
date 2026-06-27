@@ -2,7 +2,9 @@
 
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { finalVideoUrl } from "@/lib/asset-urls";
 import { FinalVideo } from "@/lib/types";
+import { READ_ONLY } from "@/lib/mode";
 
 export function FinalVideosList({
   propertyId,
@@ -38,22 +40,24 @@ export function FinalVideosList({
       <h2 className="text-lg font-medium mb-3">Final videos ({videos.length})</h2>
       <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
         {videos.map((v) => {
-          const url = `/api/file/${propertyId}/final/${encodeURIComponent(v.filename)}`;
+          const url = finalVideoUrl(propertyId, v.filename);
           const cs = v.captionSettings;
           return (
             <li
               key={v.id}
               className="relative rounded-lg border border-zinc-200 bg-zinc-50 p-3 dark:border-zinc-800 dark:bg-zinc-950"
             >
-              <button
-                onClick={() => remove(v.id)}
-                disabled={pendingId === v.id}
-                aria-label="Delete video"
-                title="Delete video"
-                className="absolute top-2 right-2 z-10 h-7 w-7 rounded-full bg-black/70 text-white text-sm hover:bg-red-600 disabled:opacity-50"
-              >
-                ×
-              </button>
+              {READ_ONLY ? null : (
+                <button
+                  onClick={() => remove(v.id)}
+                  disabled={pendingId === v.id}
+                  aria-label="Delete video"
+                  title="Delete video"
+                  className="absolute top-2 right-2 z-10 h-7 w-7 rounded-full bg-black/70 text-white text-sm hover:bg-red-600 disabled:opacity-50"
+                >
+                  ×
+                </button>
+              )}
               <video
                 src={url}
                 controls

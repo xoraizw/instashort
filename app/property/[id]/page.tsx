@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { getProperty } from "@/lib/db";
 import { remainingQuota } from "@/lib/users";
 import { rawAssetUrl } from "@/lib/storage";
+import { READ_ONLY } from "@/lib/mode";
 import { ScoreButton } from "./score-button";
 import { DirectButton } from "./direct-button";
 import { ProduceButton } from "./produce-button";
@@ -75,12 +76,18 @@ export default async function PropertyPage({
             <h1 className="font-[family-name:var(--font-bs-display)] font-black uppercase tracking-tight leading-[0.85] text-[clamp(3rem,10vw,8rem)] break-words">
               {property.name}
             </h1>
-            <DeletePropertyButton
-              propertyId={property.id}
-              propertyName={property.name}
-              variant="header"
-              redirectHome
-            />
+            {READ_ONLY ? (
+              <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-ink-muted border border-rule px-3 py-1.5">
+                read-only demo
+              </span>
+            ) : (
+              <DeletePropertyButton
+                propertyId={property.id}
+                propertyName={property.name}
+                variant="header"
+                redirectHome
+              />
+            )}
           </div>
 
           <div className="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-px bg-rule border border-rule">
@@ -117,7 +124,7 @@ export default async function PropertyPage({
           number="01"
           title="STILLS"
           eyebrow={`${totalAssets} loaded · ${scoredCount} scored`}
-          action={<ScoreButton propertyId={property.id} />}
+          action={READ_ONLY ? null : <ScoreButton propertyId={property.id} />}
         >
           {property.assets.length === 0 ? (
             <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-ink-muted">
@@ -182,21 +189,31 @@ export default async function PropertyPage({
               : "Run Direct to write the first script"
           }
           action={
-            <DirectButton
-              propertyId={property.id}
-              scoredCount={scoredCount}
-              totalCount={totalAssets}
-              existingCount={sheets.length}
-            />
+            READ_ONLY ? null : (
+              <DirectButton
+                propertyId={property.id}
+                scoredCount={scoredCount}
+                totalCount={totalAssets}
+                existingCount={sheets.length}
+              />
+            )
           }
         >
           {sheets.length > 0 ? (
             <div className="mb-4">
-              <VariationsBar
-                propertyId={property.id}
-                sheets={sheets}
-                activeId={activeSheet?.id ?? ""}
-              />
+              {READ_ONLY ? (
+                <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-ink-muted">
+                  variations <span className="text-ink-dim tabular-nums">{sheets.length}</span>
+                  <span className="mx-2 text-rule-strong">·</span>
+                  showing <span className="text-ink">{activeSheet?.name ?? "—"}</span>
+                </p>
+              ) : (
+                <VariationsBar
+                  propertyId={property.id}
+                  sheets={sheets}
+                  activeId={activeSheet?.id ?? ""}
+                />
+              )}
             </div>
           ) : null}
           {activeSheet ? (
@@ -220,19 +237,23 @@ export default async function PropertyPage({
               ` · variation "${activeSheet.name}"`
             }
             action={
-              <ProduceButton
-                propertyId={property.id}
-                renderer={activeRenderer}
-                totalShots={totalBeats}
-                renderedShots={renderedActive}
-                quotaRemaining={remaining}
-              />
+              READ_ONLY ? null : (
+                <ProduceButton
+                  propertyId={property.id}
+                  renderer={activeRenderer}
+                  totalShots={totalBeats}
+                  renderedShots={renderedActive}
+                  quotaRemaining={remaining}
+                />
+              )
             }
           >
-            <FramingToggle
-              propertyId={property.id}
-              value={property.framingMode ?? "blur"}
-            />
+            {READ_ONLY ? null : (
+              <FramingToggle
+                propertyId={property.id}
+                value={property.framingMode ?? "blur"}
+              />
+            )}
           </SectionShell>
         ) : null}
 

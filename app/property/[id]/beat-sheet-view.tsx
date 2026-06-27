@@ -2,6 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { clipUrl, rawAssetUrl } from "@/lib/asset-urls";
 import { Property, RendererKind, shotClipFor, getActiveBeatSheet } from "@/lib/types";
 
 type Props = { property: Property };
@@ -93,7 +94,7 @@ export function BeatSheetView({ property }: Props) {
                     <div className="relative">
                       {clip ? (
                         <video
-                          src={`/api/file/${property.id}/clips/${encodeURIComponent(clip)}`}
+                          src={clipUrl(property.id, clip)}
                           controls
                           muted
                           playsInline
@@ -102,7 +103,7 @@ export function BeatSheetView({ property }: Props) {
                       ) : asset ? (
                         /* eslint-disable-next-line @next/next/no-img-element */
                         <img
-                          src={`/api/file/${property.id}/raw/${encodeURIComponent(asset.filename)}`}
+                          src={rawAssetUrl(property.id, asset.filename)}
                           alt=""
                           className="h-20 w-28 rounded object-cover opacity-90"
                         />

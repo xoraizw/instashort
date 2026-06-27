@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { listProperties } from "@/lib/db";
 import { Property } from "@/lib/types";
+import { READ_ONLY } from "@/lib/mode";
 import { UploadForm } from "./upload-form";
 import { DeletePropertyButton } from "./property-actions";
 
@@ -56,25 +57,47 @@ export default async function Home() {
 
         <Rule />
 
-        {/* ─── 01 — NEW SHOOT ───────────────────────────────────────── */}
-        <section className="py-16 grid grid-cols-12 gap-8">
-          <aside className="col-span-12 lg:col-span-3 space-y-4">
-            <p className="eyebrow">Section 01 ⁄ New shoot</p>
-            <h2 className="font-[family-name:var(--font-bs-display)] font-black tracking-tight text-[clamp(2.75rem,5vw,4.5rem)] leading-[0.85]">
-              ROLL<br />
-              <span className="text-accent">FRESH</span><br />
-              TAPE.
-            </h2>
-            <p className="text-sm text-ink-dim max-w-xs">
-              Drop your stills, pick a tone, the bay does the rest.
-              10–60 photos works best.
-            </p>
-          </aside>
+        {/* ─── 01 — NEW SHOOT (hidden in read-only demo) ────────────── */}
+        {READ_ONLY ? (
+          <section className="py-12 grid grid-cols-12 gap-8 items-center">
+            <aside className="col-span-12 lg:col-span-5 space-y-4">
+              <p className="eyebrow">Demo ⁄ Read-only</p>
+              <h2 className="font-[family-name:var(--font-bs-display)] font-black tracking-tight text-[clamp(2.5rem,4.5vw,4rem)] leading-[0.85]">
+                BROWSE <span className="text-accent">ONLY</span>.
+              </h2>
+            </aside>
+            <div className="col-span-12 lg:col-span-7 border border-rule bg-panel/40 p-6">
+              <p className="text-sm text-ink-dim leading-relaxed">
+                This live URL serves the bundled demo productions for
+                viewing. Uploads, scoring, direction and renders are
+                disabled — every action would need a writable filesystem,
+                which serverless platforms don&apos;t provide.
+              </p>
+              <p className="mt-3 text-xs font-mono uppercase tracking-[0.2em] text-ink-muted">
+                <span className="text-accent">▸</span> clone the repo to run the full rig locally
+              </p>
+            </div>
+          </section>
+        ) : (
+          <section className="py-16 grid grid-cols-12 gap-8">
+            <aside className="col-span-12 lg:col-span-3 space-y-4">
+              <p className="eyebrow">Section 01 ⁄ New shoot</p>
+              <h2 className="font-[family-name:var(--font-bs-display)] font-black tracking-tight text-[clamp(2.75rem,5vw,4.5rem)] leading-[0.85]">
+                ROLL<br />
+                <span className="text-accent">FRESH</span><br />
+                TAPE.
+              </h2>
+              <p className="text-sm text-ink-dim max-w-xs">
+                Drop your stills, pick a tone, the bay does the rest.
+                10–60 photos works best.
+              </p>
+            </aside>
 
-          <div className="col-span-12 lg:col-span-9">
-            <UploadForm />
-          </div>
-        </section>
+            <div className="col-span-12 lg:col-span-9">
+              <UploadForm />
+            </div>
+          </section>
+        )}
 
         <Rule />
 
@@ -209,9 +232,11 @@ function RosterRow({
           </span>
         </span>
       </Link>
-      <div className="absolute right-3 top-1/2 -translate-y-1/2">
-        <DeletePropertyButton propertyId={property.id} propertyName={property.name} />
-      </div>
+      {READ_ONLY ? null : (
+        <div className="absolute right-3 top-1/2 -translate-y-1/2">
+          <DeletePropertyButton propertyId={property.id} propertyName={property.name} />
+        </div>
+      )}
     </li>
   );
 }
