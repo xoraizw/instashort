@@ -1,7 +1,5 @@
 import Link from "next/link";
-import { redirect } from "next/navigation";
 import { listProperties } from "@/lib/db";
-import { currentUserId } from "@/lib/session";
 import { formatUsd } from "@/lib/cost";
 import { FinalVideo, Property } from "@/lib/types";
 
@@ -13,12 +11,8 @@ interface VideoRow {
 }
 
 export default async function DashboardPage() {
-  const uid = await currentUserId();
-  if (!uid) redirect("/login");
-  const properties = await listProperties(uid);
+  const properties = await listProperties();
 
-  // Flatten every saved final video across every property into one timeline,
-  // newest first. Skips properties that have nothing rendered yet.
   const rows: VideoRow[] = properties.flatMap((p) =>
     (p.finalVideos ?? []).map((v) => ({ property: p, video: v }))
   );
@@ -29,7 +23,6 @@ export default async function DashboardPage() {
   const kbVideos = rows.filter((r) => r.video.renderer !== "ai");
   const aiCost = aiVideos.reduce((s, r) => s + (r.video.costUsd ?? 0), 0);
 
-  // Group spend by day for the simple sparkline.
   const byDay = new Map<string, number>();
   for (const r of rows) {
     const day = r.video.generatedAt.slice(0, 10);
@@ -37,53 +30,86 @@ export default async function DashboardPage() {
   }
   const dailySpend = [...byDay.entries()]
     .sort(([a], [b]) => a.localeCompare(b))
-    .slice(-14); // last 14 days
+    .slice(-14);
   const maxDaily = Math.max(0.01, ...dailySpend.map(([, v]) => v));
 
   return (
-    <div className="min-h-screen bg-zinc-50 text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100">
-      <main className="mx-auto max-w-6xl px-6 py-10 space-y-8">
-        <header className="flex items-center justify-between">
-          <div>
-            <h1 className="text-3xl font-semibold tracking-tight">Dashboard</h1>
-            <p className="text-sm text-zinc-500 mt-1">
-              Every final video rendered across all properties, with estimated cost.
-            </p>
-          </div>
+    <div className="min-h-screen text-ink">
+      {/* TOP BAR (kept consistent with home) */}
+      <header className="border-b border-rule bg-canvas/85 backdrop-blur-sm sticky top-0 z-40">
+        <div className="mx-auto max-w-6xl px-6 py-3 flex items-center justify-between">
+          <Link href="/" className="flex items-baseline gap-3">
+            <span className="font-[family-name:var(--font-bs-display)] font-black text-2xl tracking-tight">
+              quickshort<span className="text-accent">.</span>
+            </span>
+            <span className="hidden sm:inline font-mono text-[10px] uppercase tracking-[0.22em] text-ink-muted">
+              dashboard ⁄ ledger
+            </span>
+          </Link>
           <Link
             href="/"
-            className="text-sm text-zinc-500 hover:underline"
+            className="font-mono text-[11px] uppercase tracking-[0.18em] text-ink-dim hover:text-accent transition-colors"
           >
-            ← Properties
+            ← back to bay
           </Link>
-        </header>
+        </div>
+      </header>
 
-        {/* Top-line metrics. */}
-        <section className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-          <Metric label="Total spent (est.)" value={formatUsd(totalCost)} accent="amber" />
-          <Metric label="Total videos" value={String(rows.length)} />
-          <Metric label="AI videos" value={`${aiVideos.length} · ${formatUsd(aiCost)}`} accent="violet" />
-          <Metric label="Ken Burns videos" value={`${kbVideos.length} · free`} accent="emerald" />
+      <main className="mx-auto max-w-6xl px-6">
+        {/* HERO */}
+        <section className="pt-16 pb-10 stagger">
+          <p className="eyebrow">Section 00 ⁄ Ledger</p>
+          <h1 className="font-[family-name:var(--font-bs-display)] font-black tracking-tight text-[clamp(3rem,9vw,7rem)] leading-[0.85] mt-4">
+            <span className="block">PRODUCTION</span>
+            <span className="block text-accent">LEDGER<span className="text-accent">.</span></span>
+          </h1>
+          <p className="mt-6 max-w-xl text-sm text-ink-dim">
+            Every cut you've rendered, in chronological order, with an
+            estimated cost. Local rig — no billing, but the math still runs.
+          </p>
         </section>
 
-        {/* 14-day spend sparkline. */}
+        {/* METRICS */}
+        <section className="grid grid-cols-2 lg:grid-cols-4 gap-px bg-rule border border-rule mb-12">
+          <Metric label="Total spent" value={formatUsd(totalCost)} accent />
+          <Metric label="Total cuts" value={rows.length.toString().padStart(2, "0")} />
+          <Metric
+            label="AI cuts"
+            value={`${aiVideos.length.toString().padStart(2, "0")} · ${formatUsd(aiCost)}`}
+            tint="amber"
+          />
+          <Metric
+            label="Ken Burns"
+            value={`${kbVideos.length.toString().padStart(2, "0")} · free`}
+            tint="ok"
+          />
+        </section>
+
+        {/* SPARKLINE */}
         {dailySpend.length > 0 ? (
-          <section className="rounded-xl border border-zinc-200 bg-white p-6 dark:border-zinc-800 dark:bg-zinc-900">
-            <h2 className="text-sm font-medium text-zinc-500 mb-3">Last 14 days</h2>
-            <div className="flex items-end gap-1.5 h-24">
+          <section className="border border-rule p-6 mb-12 bg-panel/60">
+            <div className="flex items-baseline justify-between mb-6">
+              <p className="eyebrow">14-day burn</p>
+              <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-ink-muted">
+                max ⁄ <span className="text-ink">{formatUsd(maxDaily)}</span> per day
+              </p>
+            </div>
+            <div className="flex items-end gap-2 h-28">
               {dailySpend.map(([day, amt]) => {
-                const h = Math.max(2, Math.round((amt / maxDaily) * 96));
+                const h = Math.max(3, Math.round((amt / maxDaily) * 100));
                 return (
-                  <div key={day} className="flex flex-col items-center flex-1 gap-1">
-                    <div className="text-[10px] text-zinc-500 font-mono">
+                  <div key={day} className="flex flex-col items-center flex-1 gap-1.5 group">
+                    <div className="text-[9px] font-mono text-ink-muted tabular-nums opacity-0 group-hover:opacity-100 transition-opacity">
                       {amt > 0 ? formatUsd(amt) : ""}
                     </div>
                     <div
-                      className="w-full bg-amber-400 dark:bg-amber-500 rounded-sm"
-                      style={{ height: `${h}px` }}
+                      className="w-full bg-accent group-hover:bg-accent-2 transition-colors"
+                      style={{ height: `${h}%` }}
                       title={`${day}: ${formatUsd(amt)}`}
                     />
-                    <div className="text-[10px] text-zinc-500">{day.slice(5)}</div>
+                    <div className="text-[9px] font-mono text-ink-muted tabular-nums">
+                      {day.slice(5)}
+                    </div>
                   </div>
                 );
               })}
@@ -91,76 +117,81 @@ export default async function DashboardPage() {
           </section>
         ) : null}
 
-        {/* Per-video table. */}
-        <section className="rounded-xl border border-zinc-200 bg-white dark:border-zinc-800 dark:bg-zinc-900 overflow-hidden">
-          <header className="px-6 py-4 border-b border-zinc-200 dark:border-zinc-800">
-            <h2 className="text-lg font-medium">All videos</h2>
+        {/* TABLE */}
+        <section className="border border-rule mb-16">
+          <header className="flex items-baseline justify-between px-6 py-4 border-b border-rule">
+            <h2 className="font-[family-name:var(--font-bs-display)] font-black text-3xl tracking-tight">
+              ALL CUTS
+            </h2>
+            <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-ink-muted">
+              n = <span className="text-ink tabular-nums">{rows.length}</span>
+            </p>
           </header>
           {rows.length === 0 ? (
-            <p className="px-6 py-8 text-sm text-zinc-500">
-              No videos rendered yet. Go to a property and click <em>Generate video</em>.
+            <p className="px-6 py-12 text-center font-mono text-xs uppercase tracking-[0.22em] text-ink-muted">
+              [ no cuts rendered yet · go produce something ]
             </p>
           ) : (
             <div className="overflow-x-auto">
               <table className="w-full text-sm">
-                <thead className="bg-zinc-50 dark:bg-zinc-950 text-zinc-500 text-xs uppercase">
+                <thead className="bg-panel/50 text-ink-muted text-[10px] uppercase tracking-[0.22em] font-mono">
                   <tr>
-                    <th className="text-left px-6 py-2 font-medium">Property</th>
-                    <th className="text-left px-3 py-2 font-medium">Variation</th>
-                    <th className="text-left px-3 py-2 font-medium">Renderer</th>
-                    <th className="text-right px-3 py-2 font-medium">Cost</th>
-                    <th className="text-left px-3 py-2 font-medium">Generated</th>
-                    <th className="px-6 py-2"></th>
+                    <Th className="text-left pl-6">Production</Th>
+                    <Th className="text-left">Variation</Th>
+                    <Th className="text-left">Renderer</Th>
+                    <Th className="text-right">Cost</Th>
+                    <Th className="text-left">Rolled</Th>
+                    <Th className="pr-6"></Th>
                   </tr>
                 </thead>
                 <tbody>
                   {rows.map(({ property, video }) => (
                     <tr
                       key={video.id}
-                      className="border-t border-zinc-200 dark:border-zinc-800"
+                      className="border-t border-rule hover:bg-panel/40 transition-colors"
                     >
-                      <td className="px-6 py-2.5">
+                      <td className="pl-6 py-3.5">
                         <Link
                           href={`/property/${property.id}`}
-                          className="font-medium hover:underline"
+                          className="font-[family-name:var(--font-bs-display)] font-black text-xl uppercase tracking-tight hover:text-accent transition-colors"
                         >
                           {property.name}
                         </Link>
                       </td>
-                      <td className="px-3 py-2.5 text-zinc-600 dark:text-zinc-400">
+                      <td className="py-3.5 text-ink-dim">
                         {video.beatSheetName ?? "—"}
                       </td>
-                      <td className="px-3 py-2.5">
+                      <td className="py-3.5">
                         <RendererBadge renderer={video.renderer} />
                       </td>
-                      <td className="px-3 py-2.5 text-right font-mono">
+                      <td className="py-3.5 text-right font-mono tabular-nums text-ink">
                         {formatUsd(video.costUsd ?? 0)}
                       </td>
-                      <td className="px-3 py-2.5 text-zinc-500">
+                      <td className="py-3.5 font-mono text-xs text-ink-muted tabular-nums">
                         {new Date(video.generatedAt).toLocaleString()}
                       </td>
-                      <td className="px-6 py-2.5 text-right">
+                      <td className="pr-6 py-3.5 text-right">
                         <a
                           href={`/api/file/${property.id}/final/${encodeURIComponent(video.filename)}`}
-                          className="text-zinc-500 hover:underline"
+                          className="font-mono text-[10px] uppercase tracking-[0.22em] text-ink-dim hover:text-accent transition-colors"
                           target="_blank"
                           rel="noreferrer"
                         >
-                          open
+                          open ↗
                         </a>
                       </td>
                     </tr>
                   ))}
                 </tbody>
                 <tfoot>
-                  <tr className="border-t border-zinc-300 dark:border-zinc-700 bg-zinc-50 dark:bg-zinc-950 font-medium">
-                    <td className="px-6 py-2.5" colSpan={3}>
+                  <tr className="border-t border-rule-strong bg-panel/70 font-mono uppercase tracking-[0.18em] text-[11px]">
+                    <td className="pl-6 py-3 text-ink-muted" colSpan={3}>
                       Total
                     </td>
-                    <td className="px-3 py-2.5 text-right font-mono">
+                    <td className="py-3 text-right text-ink tabular-nums">
                       {formatUsd(totalCost)}
                     </td>
-                    <td className="px-3 py-2.5" colSpan={2}></td>
+                    <td colSpan={2} />
                   </tr>
                 </tfoot>
               </table>
@@ -168,10 +199,10 @@ export default async function DashboardPage() {
           )}
         </section>
 
-        <p className="text-xs text-zinc-500">
+        <p className="text-xs text-ink-muted mb-16 max-w-2xl">
           Costs are estimates based on LTX-Video-13B-distilled fal.ai pricing
-          (~$0.10 per single clip, ~$0.15 per start/end keyframe clip). Actual
-          billing on fal.ai may differ slightly.
+          (~$0.10 per single clip, ~$0.15 per start/end keyframe clip).
+          Actual billing may differ slightly.
         </p>
       </main>
     </div>
@@ -182,38 +213,55 @@ function Metric({
   label,
   value,
   accent,
+  tint,
 }: {
   label: string;
   value: string;
-  accent?: "amber" | "violet" | "emerald";
+  accent?: boolean;
+  tint?: "amber" | "ok";
 }) {
-  const accentClass =
-    accent === "amber"
-      ? "text-amber-700 dark:text-amber-300"
-      : accent === "violet"
-        ? "text-violet-700 dark:text-violet-300"
-        : accent === "emerald"
-          ? "text-emerald-700 dark:text-emerald-300"
-          : "";
+  const valueClass = accent
+    ? "text-accent"
+    : tint === "amber"
+      ? "text-accent-2"
+      : tint === "ok"
+        ? "text-ok"
+        : "text-ink";
   return (
-    <div className="rounded-xl border border-zinc-200 bg-white p-4 dark:border-zinc-800 dark:bg-zinc-900">
-      <div className="text-xs text-zinc-500">{label}</div>
-      <div className={"text-xl font-semibold mt-1 " + accentClass}>{value}</div>
+    <div className="bg-canvas p-6 relative">
+      <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-ink-muted">
+        {label}
+      </p>
+      <p
+        className={`mt-2 font-[family-name:var(--font-bs-display)] font-black text-3xl sm:text-4xl tracking-tight tabular-nums ${valueClass}`}
+      >
+        {value}
+      </p>
     </div>
   );
+}
+
+function Th({
+  children,
+  className = "",
+}: {
+  children?: React.ReactNode;
+  className?: string;
+}) {
+  return <th className={`py-3 font-normal ${className}`}>{children}</th>;
 }
 
 function RendererBadge({ renderer }: { renderer?: string }) {
   if (renderer === "ai") {
     return (
-      <span className="rounded px-1.5 py-0.5 text-xs bg-violet-100 text-violet-700 dark:bg-violet-900/40 dark:text-violet-300">
-        AI · fal.ai
+      <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-accent-2 border border-accent-2/40 px-2 py-0.5">
+        ai · fal
       </span>
     );
   }
   return (
-    <span className="rounded px-1.5 py-0.5 text-xs bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300">
-      Ken Burns
+    <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-ok border border-ok/40 px-2 py-0.5">
+      ken burns
     </span>
   );
 }

@@ -69,16 +69,16 @@ export async function deleteProperty(id: string): Promise<boolean> {
   }
 }
 
-export async function listProperties(ownerId?: string): Promise<Property[]> {
+// Offline build is single-user: the ownerId arg is accepted but ignored so
+// existing JSONs (which may carry an old owner id) still show up.
+export async function listProperties(_ownerId?: string): Promise<Property[]> {
   await ensureDirs();
   const files = await fs.readdir(PROPERTIES_DIR);
   const properties: Property[] = [];
   for (const file of files) {
     if (!file.endsWith(".json")) continue;
     const raw = await fs.readFile(path.join(PROPERTIES_DIR, file), "utf-8");
-    const p = migrateOnRead(JSON.parse(raw) as Property);
-    if (ownerId && p.ownerId !== ownerId) continue;
-    properties.push(p);
+    properties.push(migrateOnRead(JSON.parse(raw) as Property));
   }
   return properties.sort((a, b) => b.createdAt.localeCompare(a.createdAt));
 }

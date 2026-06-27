@@ -1,0 +1,506 @@
+{
+  "id": "f943a866-9431-4a0a-b503-740fba09c5c8",
+  "name": "demo video",
+  "tone": "investor",
+  "targetSeconds": 30,
+  "assets": [
+    {
+      "id": "dd0a42c3-1066-4117-b0e0-1df3b640aee2",
+      "filename": "dd0a42c3-1066-4117-b0e0-1df3b640aee2.jpg",
+      "originalName": "0-living-room5.087b2c6f-fb51-4494-90b3-d326d3c94ec9.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 75841,
+      "uploadedAt": "2026-05-18T11:20:03.283Z",
+      "score": {
+        "roomType": "living_room",
+        "quality": 6,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "A cozy living room featuring a sofa, chairs, and decorative elements.",
+        "notes": "good lighting but slightly cluttered."
+      }
+    },
+    {
+      "id": "073fba25-ecbb-40de-a8a5-b849aec637a0",
+      "filename": "073fba25-ecbb-40de-a8a5-b849aec637a0.jpg",
+      "originalName": "1.f1fa3c78-0459-47fd-9eb4-f08a248744c3.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 78667,
+      "uploadedAt": "2026-05-18T11:20:03.285Z",
+      "score": {
+        "roomType": "kitchen",
+        "quality": 6,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "A modern kitchen featuring stainless steel appliances and a clean layout.",
+        "notes": "good lighting, slight angle distortion."
+      }
+    },
+    {
+      "id": "e8abd18a-4ed1-4a9a-aef5-23611ee78033",
+      "filename": "e8abd18a-4ed1-4a9a-aef5-23611ee78033.jpg",
+      "originalName": "2.16fab24f-9392-43b1-a796-12ed91130b1f.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 67611,
+      "uploadedAt": "2026-05-18T11:20:03.288Z",
+      "score": {
+        "roomType": "kitchen",
+        "quality": 6,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "A modern kitchen featuring stainless steel appliances and white cabinetry.",
+        "notes": "good lighting, but slightly cluttered countertop."
+      }
+    },
+    {
+      "id": "7dfcf8ca-9bda-4746-b254-3939f161e736",
+      "filename": "7dfcf8ca-9bda-4746-b254-3939f161e736.jpg",
+      "originalName": "2-kitchen4.b40b8bc0-23a2-4cc3-9090-78d8d7d3b4b7.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 81110,
+      "uploadedAt": "2026-05-18T11:20:03.291Z",
+      "score": {
+        "roomType": "kitchen",
+        "quality": 6,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "A modern kitchen featuring stainless steel appliances and a small dining table.",
+        "notes": "good lighting, but slightly cluttered with appliances on the counter."
+      }
+    },
+    {
+      "id": "dacb9d14-d61b-480e-895c-834cb69fce16",
+      "filename": "dacb9d14-d61b-480e-895c-834cb69fce16.jpg",
+      "originalName": "3-wd2.d685ddab-2471-4be2-b28d-5ed90382d8dc.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 25842,
+      "uploadedAt": "2026-05-18T11:20:03.294Z",
+      "score": {
+        "roomType": "other",
+        "quality": 4,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "A laundry area featuring a washer and dryer.",
+        "notes": "minimal lighting, cluttered appearance with no decor."
+      }
+    },
+    {
+      "id": "b127b404-4897-4cd3-b360-33ce03d46e93",
+      "filename": "b127b404-4897-4cd3-b360-33ce03d46e93.jpg",
+      "originalName": "6.5daca65f-c199-4318-a037-4b3753cd7b9c.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 98541,
+      "uploadedAt": "2026-05-18T11:20:03.296Z",
+      "score": {
+        "roomType": "living_room",
+        "quality": 6,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "A cozy living room with modern decor and a small kitchen area visible in the background.",
+        "notes": "some clutter on the table, lighting is adequate but could be improved."
+      }
+    },
+    {
+      "id": "c2faa05b-fc33-4b4f-bc3a-1309c243f21e",
+      "filename": "c2faa05b-fc33-4b4f-bc3a-1309c243f21e.jpg",
+      "originalName": "8.83bba2e3-f021-4088-a4a4-8f853e7c7723.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 105551,
+      "uploadedAt": "2026-05-18T11:20:03.300Z",
+      "score": {
+        "roomType": "living_room",
+        "quality": 6,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "A cozy living room featuring a sofa, coffee table, and decorative plants.",
+        "notes": "neutral lighting, minimal clutter, but lacks dynamic composition."
+      }
+    },
+    {
+      "id": "8e84e615-101d-4dbb-ba86-0a992c1630fc",
+      "filename": "8e84e615-101d-4dbb-ba86-0a992c1630fc.jpg",
+      "originalName": "9.ee986332-cdc2-4e40-b7d1-022c5731e525.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 109237,
+      "uploadedAt": "2026-05-18T11:20:03.303Z",
+      "score": {
+        "roomType": "bedroom",
+        "quality": 7,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "A well-lit bedroom featuring a bed, nightstands, and a decorative plant.",
+        "notes": "good lighting, minimal clutter, slight shadows from window blinds."
+      }
+    },
+    {
+      "id": "9e7fa3e0-f16a-47fd-a191-f066d6acb05d",
+      "filename": "9e7fa3e0-f16a-47fd-a191-f066d6acb05d.jpg",
+      "originalName": "10.d850b1c5-0202-4cc4-a982-24372900850b.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 154751,
+      "uploadedAt": "2026-05-18T11:20:03.306Z",
+      "score": {
+        "roomType": "yard",
+        "quality": 5,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "A playground area with colorful equipment and a backdrop of gray buildings.",
+        "notes": "lacks focal interest, minimal landscaping."
+      }
+    },
+    {
+      "id": "8d1efd63-a031-464b-b44e-c8132120f54b",
+      "filename": "8d1efd63-a031-464b-b44e-c8132120f54b.jpg",
+      "originalName": "2020-03-17 (1).jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 113723,
+      "uploadedAt": "2026-05-18T11:20:03.309Z",
+      "score": {
+        "roomType": "exterior",
+        "quality": 5,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "A view of a multi-unit apartment building with accessible parking spaces.",
+        "notes": "cloudy lighting, lack of vibrant colors, slightly cluttered parking area."
+      }
+    },
+    {
+      "id": "04d4d4af-0b4a-417a-b60f-f395cc9908eb",
+      "filename": "04d4d4af-0b4a-417a-b60f-f395cc9908eb.jpg",
+      "originalName": "2023-02-16.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 103859,
+      "uploadedAt": "2026-05-18T11:20:03.312Z",
+      "score": {
+        "roomType": "exterior",
+        "quality": 6,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "A well-maintained multi-unit apartment building with a clear blue sky in the background.",
+        "notes": "good lighting, but lacks dynamic composition."
+      }
+    },
+    {
+      "id": "1b95f70a-d33a-401b-bca4-3bcc73c8f4d0",
+      "filename": "1b95f70a-d33a-401b-bca4-3bcc73c8f4d0.jpg",
+      "originalName": "Copy of esperanza.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 82891,
+      "uploadedAt": "2026-05-18T11:20:03.316Z",
+      "score": {
+        "roomType": "view",
+        "quality": 5,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "A panoramic view of a residential complex with multiple gray buildings and parked cars.",
+        "notes": "wide angle, but lacks focal interest and depth."
+      }
+    },
+    {
+      "id": "eddaccee-c677-4f15-8236-d88d7b6d0a65",
+      "filename": "eddaccee-c677-4f15-8236-d88d7b6d0a65.jpg",
+      "originalName": "Copy of esperanza-ar.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 53304,
+      "uploadedAt": "2026-05-18T11:20:03.320Z",
+      "score": {
+        "roomType": "view",
+        "quality": 5,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "A view of a residential area with multiple gray buildings and parked cars.",
+        "notes": "dull lighting, lack of focal point"
+      }
+    },
+    {
+      "id": "b1ef8da6-a6d0-47a2-9d70-2d11af500b68",
+      "filename": "b1ef8da6-a6d0-47a2-9d70-2d11af500b68.png",
+      "originalName": "Generated Image March 07, 2026 - 10_37PM.png",
+      "mimeType": "image/png",
+      "sizeBytes": 2045697,
+      "uploadedAt": "2026-05-18T11:20:03.325Z",
+      "score": {
+        "roomType": "bedroom",
+        "quality": 6,
+        "isHero": false,
+        "hasPeople": true,
+        "isBlurry": false,
+        "description": "A cozy bedroom featuring a bed with a patterned blanket and a person resting under it.",
+        "notes": "cluttered with a person in bed, soft lighting."
+      }
+    },
+    {
+      "id": "afc2b1fe-9d85-45cb-ad6b-e9d3f4bff6ec",
+      "filename": "afc2b1fe-9d85-45cb-ad6b-e9d3f4bff6ec.jpg",
+      "originalName": "IMG_8973.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 43560,
+      "uploadedAt": "2026-05-18T11:20:03.328Z",
+      "score": {
+        "roomType": "kitchen",
+        "quality": 8,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "A modern kitchen featuring stainless steel appliances and a clean layout.",
+        "notes": "well-lit, minimal clutter, good composition."
+      }
+    },
+    {
+      "id": "c30096ff-4186-4a2e-bb59-123b4a0d1d10",
+      "filename": "c30096ff-4186-4a2e-bb59-123b4a0d1d10.png",
+      "originalName": "Logo - Esperanza - Color.png",
+      "mimeType": "image/png",
+      "sizeBytes": 66542,
+      "uploadedAt": "2026-05-18T11:20:03.331Z",
+      "score": {
+        "roomType": "other",
+        "quality": 0,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "Logo of Esperanza at Queenston.",
+        "notes": "N/A"
+      }
+    }
+  ],
+  "status": "done",
+  "createdAt": "2026-05-18T11:20:03.331Z",
+  "updatedAt": "2026-05-18T11:24:53.326Z",
+  "activeRenderer": "ai",
+  "beatSheets": [
+    {
+      "hookLine": "Discover your next investment",
+      "voiceStyle": "warm female narrator",
+      "closingCta": "Tour today — link in bio",
+      "beats": [
+        {
+          "id": "beat1",
+          "startAssetId": "04d4d4af-0b4a-417a-b60f-f395cc9908eb",
+          "endAssetId": "04d4d4af-0b4a-417a-b60f-f395cc9908eb",
+          "motion": "static",
+          "durationSeconds": 3,
+          "voiceover": "A well-maintained multi-unit apartment building awaits.",
+          "caption": "Well-maintained multi-unit apartment building.",
+          "rationale": "The exterior shot highlights the property's appeal.",
+          "aiClipFilename": "beat1-ai.mp4",
+          "estimatedCostUsd": 0.3,
+          "audioFilename": "beat1.mp3",
+          "audioDurationSeconds": 3.72
+        },
+        {
+          "id": "beat2",
+          "startAssetId": "b127b404-4897-4cd3-b360-33ce03d46e93",
+          "motion": "slow_pan_left",
+          "durationSeconds": 4,
+          "voiceover": "Step inside this cozy living space.",
+          "caption": "Cozy living room with modern decor.",
+          "rationale": "This living room shot showcases the interior's warmth.",
+          "aiClipFilename": "beat2-ai.mp4",
+          "estimatedCostUsd": 0.25,
+          "audioFilename": "beat2.mp3",
+          "audioDurationSeconds": 3.02
+        },
+        {
+          "id": "beat3",
+          "startAssetId": "afc2b1fe-9d85-45cb-ad6b-e9d3f4bff6ec",
+          "motion": "slow_pan_right",
+          "durationSeconds": 4,
+          "voiceover": "Enjoy cooking in this modern kitchen.",
+          "caption": "Modern kitchen with stainless steel appliances.",
+          "rationale": "The kitchen shot emphasizes functional space for investors.",
+          "aiClipFilename": "beat3-ai.mp4",
+          "estimatedCostUsd": 0.25,
+          "audioFilename": "beat3.mp3",
+          "audioDurationSeconds": 2.59
+        },
+        {
+          "id": "beat4",
+          "startAssetId": "8e84e615-101d-4dbb-ba86-0a992c1630fc",
+          "motion": "tilt_up",
+          "durationSeconds": 3,
+          "voiceover": "The bright, inviting bedroom awaits you.",
+          "caption": "Well-lit bedroom with elegant decor.",
+          "rationale": "This bedroom shot adds comfort and appeal.",
+          "aiClipFilename": "beat4-ai.mp4",
+          "estimatedCostUsd": 0.25,
+          "audioFilename": "beat4.mp3",
+          "audioDurationSeconds": 2.93
+        },
+        {
+          "id": "beat5",
+          "startAssetId": "04d4d4af-0b4a-417a-b60f-f395cc9908eb",
+          "endAssetId": "04d4d4af-0b4a-417a-b60f-f395cc9908eb",
+          "motion": "static",
+          "durationSeconds": 1,
+          "voiceover": "Invest in your future today.",
+          "caption": "Explore your investment opportunities.",
+          "rationale": "Closing with the exterior reinforces the property overview.",
+          "aiClipFilename": "beat5-ai.mp4",
+          "estimatedCostUsd": 0.3,
+          "audioFilename": "beat5.mp3",
+          "audioDurationSeconds": 1.99
+        }
+      ],
+      "id": "ef8304c3-41fc-4afd-8f12-08badbb346ad",
+      "name": "Variation 1",
+      "createdAt": "2026-05-18T11:20:56.604Z",
+      "targetSeconds": 15
+    },
+    {
+      "hookLine": "Your next opportunity awaits",
+      "voiceStyle": "confident male narrator",
+      "closingCta": "Schedule a tour today!",
+      "beats": [
+        {
+          "id": "beat1",
+          "startAssetId": "04d4d4af-0b4a-417a-b60f-f395cc9908eb",
+          "motion": "static",
+          "durationSeconds": 3,
+          "voiceover": "Invest in a well-maintained building.",
+          "caption": "Multi-unit apartment building with a clear sky.",
+          "rationale": "Sets the stage with a strong exterior shot."
+        },
+        {
+          "id": "beat2",
+          "startAssetId": "b127b404-4897-4cd3-b360-33ce03d46e93",
+          "motion": "slow_pan_right",
+          "durationSeconds": 4,
+          "voiceover": "A cozy living room for relaxation.",
+          "caption": "Cozy living room with modern decor.",
+          "rationale": "Highlights the inviting living space."
+        },
+        {
+          "id": "beat3",
+          "startAssetId": "afc2b1fe-9d85-45cb-ad6b-e9d3f4bff6ec",
+          "motion": "push_in",
+          "durationSeconds": 3,
+          "voiceover": "Experience a modern kitchen layout.",
+          "caption": "Modern kitchen with stainless steel appliances.",
+          "rationale": "Showcases the functional kitchen area."
+        },
+        {
+          "id": "beat4",
+          "startAssetId": "8e84e615-101d-4dbb-ba86-0a992c1630fc",
+          "motion": "tilt_up",
+          "durationSeconds": 3,
+          "voiceover": "Well-lit bedrooms for comfort and style.",
+          "caption": "Bright bedroom with tasteful decor.",
+          "rationale": "Emphasizes the appeal of the bedroom."
+        },
+        {
+          "id": "beat5",
+          "startAssetId": "04d4d4af-0b4a-417a-b60f-f395cc9908eb",
+          "motion": "static",
+          "durationSeconds": 2,
+          "voiceover": "Don't miss out on this opportunity.",
+          "caption": "Schedule a tour and explore today.",
+          "rationale": "Concludes with a strong call to action."
+        }
+      ],
+      "id": "290952bc-f1f4-4983-8234-6b458a481480",
+      "name": "Variation 2",
+      "createdAt": "2026-05-18T11:21:40.065Z",
+      "targetSeconds": 15
+    }
+  ],
+  "activeBeatSheetId": "ef8304c3-41fc-4afd-8f12-08badbb346ad",
+  "beatSheet": {
+    "hookLine": "Discover your next investment",
+    "voiceStyle": "warm female narrator",
+    "closingCta": "Tour today — link in bio",
+    "beats": [
+      {
+        "id": "beat1",
+        "startAssetId": "04d4d4af-0b4a-417a-b60f-f395cc9908eb",
+        "endAssetId": "04d4d4af-0b4a-417a-b60f-f395cc9908eb",
+        "motion": "static",
+        "durationSeconds": 3,
+        "voiceover": "A well-maintained multi-unit apartment building awaits.",
+        "caption": "Well-maintained multi-unit apartment building.",
+        "rationale": "The exterior shot highlights the property's appeal."
+      },
+      {
+        "id": "beat2",
+        "startAssetId": "b127b404-4897-4cd3-b360-33ce03d46e93",
+        "motion": "slow_pan_left",
+        "durationSeconds": 4,
+        "voiceover": "Step inside this cozy living space.",
+        "caption": "Cozy living room with modern decor.",
+        "rationale": "This living room shot showcases the interior's warmth."
+      },
+      {
+        "id": "beat3",
+        "startAssetId": "afc2b1fe-9d85-45cb-ad6b-e9d3f4bff6ec",
+        "motion": "slow_pan_right",
+        "durationSeconds": 4,
+        "voiceover": "Enjoy cooking in this modern kitchen.",
+        "caption": "Modern kitchen with stainless steel appliances.",
+        "rationale": "The kitchen shot emphasizes functional space for investors."
+      },
+      {
+        "id": "beat4",
+        "startAssetId": "8e84e615-101d-4dbb-ba86-0a992c1630fc",
+        "motion": "tilt_up",
+        "durationSeconds": 3,
+        "voiceover": "The bright, inviting bedroom awaits you.",
+        "caption": "Well-lit bedroom with elegant decor.",
+        "rationale": "This bedroom shot adds comfort and appeal."
+      },
+      {
+        "id": "beat5",
+        "startAssetId": "04d4d4af-0b4a-417a-b60f-f395cc9908eb",
+        "endAssetId": "04d4d4af-0b4a-417a-b60f-f395cc9908eb",
+        "motion": "static",
+        "durationSeconds": 1,
+        "voiceover": "Invest in your future today.",
+        "caption": "Explore your investment opportunities.",
+        "rationale": "Closing with the exterior reinforces the property overview."
+      }
+    ],
+    "id": "ef8304c3-41fc-4afd-8f12-08badbb346ad",
+    "name": "Variation 1",
+    "createdAt": "2026-05-18T11:20:56.604Z",
+    "targetSeconds": 15
+  },
+  "captionSettings": {
+    "fontFamily": "poppins",
+    "fontSize": 40,
+    "bold": true,
+    "underline": false,
+    "positionMode": "static"
+  },
+  "finalVideos": [
+    {
+      "id": "8be5fdfe-a4e3-491f-bc46-e06aac7fc210",
+      "filename": "final-1779103491092.mp4",
+      "generatedAt": "2026-05-18T11:24:53.326Z",
+      "captionSettings": {
+        "fontFamily": "poppins",
+        "fontSize": 40,
+        "bold": true,
+        "underline": false,
+        "positionMode": "static"
+      },
+      "renderer": "ai",
+      "beatSheetId": "ef8304c3-41fc-4afd-8f12-08badbb346ad",
+      "beatSheetName": "Variation 1",
+      "costUsd": 1.35
+    }
+  ],
+  "finalVideoFilename": "final-1779103491092.mp4",
+  "ownerId": "u_soft-launch-tester"
+}

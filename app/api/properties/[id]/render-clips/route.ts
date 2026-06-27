@@ -3,8 +3,6 @@ import { getProperty, saveProperty } from "@/lib/db";
 import { getRenderer } from "@/lib/video/renderer";
 import { RendererKind, Shot, shotClipFor, getActiveBeatSheet } from "@/lib/types";
 import { estimateAiClipCost } from "@/lib/cost";
-import { currentUserId } from "@/lib/session";
-import { getUser, remainingQuota } from "@/lib/users";
 
 export const runtime = "nodejs";
 export const maxDuration = 600;
@@ -39,21 +37,9 @@ export async function POST(req: NextRequest, ctx: { params: Promise<{ id: string
   const limit =
     typeof body.limit === "number" && body.limit > 0 ? Math.floor(body.limit) : Infinity;
 
-  const uid = await currentUserId();
-  if (!uid) return NextResponse.json({ error: "Not signed in" }, { status: 401 });
-
   const property = await getProperty(id);
   if (!property) return NextResponse.json({ error: "Not found" }, { status: 404 });
-  if (property.ownerId && property.ownerId !== uid) {
-    return NextResponse.json({ error: "Forbidden" }, { status: 403 });
-  }
-  // Don't let a quota-exhausted user spend on (paid) AI renders.
-  if (renderer === "ai" && remainingQuota(await getUser(uid)) <= 0) {
-    return NextResponse.json(
-      { error: "You've used your free video for this account." },
-      { status: 403 }
-    );
-  }
+  // Offline build: no login, no ownership check, no quota gate.
   const activeSheet = getActiveBeatSheet(property);
   if (!activeSheet) {
     return NextResponse.json({ error: "No beat sheet — run Direct first." }, { status: 400 });

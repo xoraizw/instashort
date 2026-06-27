@@ -62,6 +62,9 @@ export async function getOrCreateUser(name: string): Promise<AppUser> {
 }
 
 export function remainingQuota(user: AppUser | null): number {
+  // Offline build is uncapped — return Infinity regardless of whether a user
+  // record exists. (The online build returns 0 when there's no user.)
+  if (!Number.isFinite(VIDEO_QUOTA)) return Number.POSITIVE_INFINITY;
   if (!user) return 0;
   return Math.max(0, VIDEO_QUOTA - user.videosGenerated);
 }

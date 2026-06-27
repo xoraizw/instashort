@@ -10,8 +10,6 @@ import {
   getActiveBeatSheet,
 } from "@/lib/types";
 import { shotClipCostForRenderer } from "@/lib/cost";
-import { currentUserId } from "@/lib/session";
-import { getUser, saveUser, remainingQuota } from "@/lib/users";
 
 export const runtime = "nodejs";
 export const maxDuration = 600;
@@ -23,23 +21,9 @@ function shortError(err: unknown): string {
 
 export async function POST(_req: NextRequest, ctx: { params: Promise<{ id: string }> }) {
   const { id } = await ctx.params;
-  const uid = await currentUserId();
-  if (!uid) return NextResponse.json({ error: "Not signed in" }, { status: 401 });
-
   const property = await getProperty(id);
   if (!property) return NextResponse.json({ error: "Not found" }, { status: 404 });
-  if (property.ownerId && property.ownerId !== uid) {
-    return NextResponse.json({ error: "Forbidden" }, { status: 403 });
-  }
-
-  // Quota gate: each user may produce a limited number of final videos.
-  const user = await getUser(uid);
-  if (remainingQuota(user) <= 0) {
-    return NextResponse.json(
-      { error: "You've used your free video for this account." },
-      { status: 403 }
-    );
-  }
+  // Offline build: no login, no ownership check, no quota gate.
 
   const activeSheet = getActiveBeatSheet(property);
   if (!activeSheet) {
@@ -116,12 +100,6 @@ export async function POST(_req: NextRequest, ctx: { params: Promise<{ id: strin
     property.finalVideoFilename = finalFilename;
     property.status = "done";
     await saveProperty(property);
-
-    // Count this against the user's quota.
-    if (user) {
-      user.videosGenerated += 1;
-      await saveUser(user);
-    }
 
     return NextResponse.json({ property });
   } catch (err) {

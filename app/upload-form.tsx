@@ -7,6 +7,8 @@ export function UploadForm() {
   const router = useRouter();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [fileCount, setFileCount] = useState(0);
+  const [name, setName] = useState("");
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -28,55 +30,141 @@ export function UploadForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} className="space-y-4">
-      <div>
-        <label className="block text-sm font-medium mb-1">Property name</label>
-        <input
-          name="name"
-          required
-          placeholder="e.g. 123 Pine St"
-          className="w-full rounded-md border border-zinc-300 bg-white px-3 py-2 text-sm dark:border-zinc-700 dark:bg-zinc-950"
-        />
+    <form
+      onSubmit={onSubmit}
+      className="relative border border-rule bg-panel/60 backdrop-blur-[1px]"
+    >
+      {/* SLATE STRIP — header */}
+      <div className="flex items-center justify-between border-b border-rule px-5 py-3 font-mono text-[10px] uppercase tracking-[0.22em] text-ink-muted">
+        <span className="inline-flex items-center gap-2 text-ink-dim">
+          <span className="w-1.5 h-1.5 bg-accent rounded-full" />
+          slate ready
+        </span>
+        <span>
+          scene <span className="text-ink tabular-nums">01</span>
+          <span className="mx-2 text-rule-strong">·</span>
+          take <span className="text-ink tabular-nums">01</span>
+          <span className="mx-2 text-rule-strong">·</span>
+          roll <span className="text-ink tabular-nums">A</span>
+        </span>
       </div>
 
-      <div>
-        <label className="block text-sm font-medium mb-1">Tone</label>
-        <select
-          name="tone"
-          defaultValue="luxury"
-          className="w-full rounded-md border border-zinc-300 bg-white px-3 py-2 text-sm dark:border-zinc-700 dark:bg-zinc-950"
+      <div className="perfs opacity-20" />
+
+      {/* THREE SLATE FIELDS */}
+      <div className="grid grid-cols-1 lg:grid-cols-12">
+        {/* Property slug */}
+        <SlateField label="A ⁄ Slug" hint="property name on slate" wide>
+          <input
+            name="name"
+            required
+            value={name}
+            onChange={(e) => setName(e.target.value.toUpperCase())}
+            placeholder="123 PINE ST"
+            autoComplete="off"
+            className="w-full bg-transparent font-[family-name:var(--font-bs-display)] font-black text-3xl sm:text-4xl tracking-tight focus:outline-none uppercase placeholder:text-ink-muted/40 caret-accent"
+          />
+        </SlateField>
+
+        {/* Tone */}
+        <SlateField label="B ⁄ Tone" hint="direction note">
+          <div className="relative">
+            <select
+              name="tone"
+              defaultValue="luxury"
+              className="w-full bg-transparent font-[family-name:var(--font-bs-display)] font-black text-3xl sm:text-4xl tracking-tight uppercase focus:outline-none appearance-none cursor-pointer pr-6"
+            >
+              <option value="luxury" className="bg-canvas text-ink">LUXURY</option>
+              <option value="family" className="bg-canvas text-ink">FAMILY</option>
+              <option value="investor" className="bg-canvas text-ink">INVESTOR</option>
+            </select>
+            <span className="pointer-events-none absolute right-0 top-1/2 -translate-y-1/2 text-accent font-[family-name:var(--font-bs-display)] text-2xl">
+              ▾
+            </span>
+          </div>
+        </SlateField>
+
+        {/* Photos */}
+        <SlateField
+          label="C ⁄ Roll"
+          hint={fileCount > 0 ? `${fileCount} stills loaded` : "stills · 10–60"}
         >
-          <option value="luxury">Luxury</option>
-          <option value="family">Family-friendly</option>
-          <option value="investor">Investor</option>
-        </select>
-        <p className="text-xs text-zinc-500 mt-1">
-          You&apos;ll pick the video length when creating each beat-sheet variation.
+          <label className="block cursor-pointer">
+            <input
+              name="photos"
+              type="file"
+              multiple
+              accept="image/*"
+              required
+              onChange={(e) => setFileCount(e.target.files?.length ?? 0)}
+              className="sr-only"
+            />
+            <span
+              className={
+                "font-[family-name:var(--font-bs-display)] font-black text-3xl sm:text-4xl tracking-tight uppercase block transition-colors " +
+                (fileCount > 0 ? "text-accent" : "text-ink hover:text-accent")
+              }
+            >
+              {fileCount > 0
+                ? `${String(fileCount).padStart(2, "0")} STILLS ▸`
+                : "▶ LOAD ROLL"}
+            </span>
+          </label>
+        </SlateField>
+      </div>
+
+      {error ? (
+        <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-accent border-t border-rule px-5 py-3">
+          ⚠ err · {error}
         </p>
+      ) : null}
+
+      {/* ACTION BAR */}
+      <div className="flex items-stretch border-t border-rule">
+        <p className="flex-1 px-5 py-4 text-[10px] font-mono uppercase tracking-[0.22em] text-ink-muted self-center">
+          out · 1080×1920 · 30 fps · h264 · ~30–45s
+        </p>
+        <button
+          type="submit"
+          disabled={busy}
+          className="group relative px-8 py-4 bg-accent text-canvas font-[family-name:var(--font-bs-display)] font-black text-2xl sm:text-3xl tracking-tight uppercase hover:bg-accent-2 disabled:opacity-50 transition-colors inline-flex items-center gap-3 self-stretch"
+        >
+          {busy ? "rolling…" : "▶ roll camera"}
+        </button>
       </div>
-
-      <div>
-        <label className="block text-sm font-medium mb-1">Photos</label>
-        <input
-          name="photos"
-          type="file"
-          multiple
-          accept="image/*"
-          required
-          className="w-full text-sm file:mr-3 file:rounded-md file:border-0 file:bg-zinc-900 file:px-3 file:py-2 file:text-white dark:file:bg-zinc-100 dark:file:text-zinc-900"
-        />
-        <p className="text-xs text-zinc-500 mt-1">10–60 photos works best.</p>
-      </div>
-
-      {error ? <p className="text-sm text-red-600">{error}</p> : null}
-
-      <button
-        type="submit"
-        disabled={busy}
-        className="rounded-md bg-zinc-900 px-4 py-2 text-sm font-medium text-white hover:bg-zinc-700 disabled:opacity-50 dark:bg-zinc-100 dark:text-zinc-900"
-      >
-        {busy ? "Uploading…" : "Create property"}
-      </button>
     </form>
+  );
+}
+
+function SlateField({
+  label,
+  hint,
+  children,
+  wide = false,
+}: {
+  label: string;
+  hint?: string;
+  children: React.ReactNode;
+  wide?: boolean;
+}) {
+  return (
+    <div
+      className={
+        "px-5 py-5 border-b border-rule lg:border-b-0 lg:border-r last:border-r-0 " +
+        (wide ? "lg:col-span-6" : "lg:col-span-3")
+      }
+    >
+      <div className="flex items-baseline justify-between mb-3">
+        <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-ink-muted">
+          {label}
+        </span>
+        {hint ? (
+          <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-ink-muted/70">
+            {hint}
+          </span>
+        ) : null}
+      </div>
+      {children}
+    </div>
   );
 }

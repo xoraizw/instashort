@@ -46,9 +46,9 @@ export function DeletePropertyButton({
       <button
         onClick={remove}
         disabled={busy}
-        className="rounded-md border border-red-300 px-3 py-1.5 text-xs font-medium text-red-700 hover:bg-red-50 disabled:opacity-50 dark:border-red-800 dark:text-red-300 dark:hover:bg-red-900/30"
+        className="border border-rule px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.22em] text-ink-dim hover:border-accent hover:text-accent disabled:opacity-40 transition-colors"
       >
-        {busy ? "Deleting…" : "Delete property"}
+        {busy ? "purging…" : "× wipe production"}
       </button>
     );
   }
@@ -57,8 +57,8 @@ export function DeletePropertyButton({
       onClick={remove}
       disabled={busy}
       aria-label="Delete property"
-      title="Delete property"
-      className="h-7 w-7 rounded-full bg-zinc-200 text-zinc-500 hover:bg-red-600 hover:text-white disabled:opacity-50 dark:bg-zinc-800 dark:text-zinc-400"
+      title="Wipe this production"
+      className="h-7 w-7 border border-rule text-ink-muted hover:border-accent hover:text-accent disabled:opacity-40 transition-colors font-mono text-sm"
     >
       ×
     </button>

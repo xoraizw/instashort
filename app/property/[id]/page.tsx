@@ -1,8 +1,7 @@
 import Link from "next/link";
-import { notFound, redirect } from "next/navigation";
+import { notFound } from "next/navigation";
 import { getProperty } from "@/lib/db";
-import { currentUserId } from "@/lib/session";
-import { getUser, remainingQuota } from "@/lib/users";
+import { remainingQuota } from "@/lib/users";
 import { rawAssetUrl } from "@/lib/storage";
 import { ScoreButton } from "./score-button";
 import { DirectButton } from "./direct-button";
@@ -27,12 +26,9 @@ export default async function PropertyPage({
   params: Promise<{ id: string }>;
 }) {
   const { id } = await params;
-  const uid = await currentUserId();
-  if (!uid) redirect("/login");
   const property = await getProperty(id);
   if (!property) notFound();
-  if (property.ownerId && property.ownerId !== uid) notFound();
-  const remaining = remainingQuota(await getUser(uid));
+  const remaining = remainingQuota(null);
 
   const totalAssets = property.assets.length;
   const scoredCount = property.assets.filter((a) => a.score).length;
@@ -40,113 +36,162 @@ export default async function PropertyPage({
   const sheets = property.beatSheets ?? [];
   const activeSheet = getActiveBeatSheet(property);
   const activeShots = activeSheet?.scenes.flatMap((s) => s.shots) ?? [];
-  const totalBeats = activeShots.length; // total shots in the active variation
+  const totalBeats = activeShots.length;
   const renderedActive = activeShots.filter((s) => shotClipFor(s, activeRenderer)).length;
+  const finals = property.finalVideos?.length ?? (property.finalVideoFilename ? 1 : 0);
 
   return (
-    <div className="min-h-screen bg-zinc-50 text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100">
-      <main className="mx-auto max-w-6xl px-6 py-10 space-y-8">
-        <div>
-          <Link href="/" className="text-sm text-zinc-500 hover:underline">
-            ← All properties
+    <div className="min-h-screen text-ink">
+      {/* TOP BAR */}
+      <header className="border-b border-rule bg-canvas/85 backdrop-blur-sm sticky top-0 z-40">
+        <div className="mx-auto max-w-6xl px-6 py-3 flex items-center justify-between">
+          <Link href="/" className="flex items-baseline gap-3">
+            <span className="font-[family-name:var(--font-bs-display)] font-black text-2xl tracking-tight">
+              quickshort<span className="text-accent">.</span>
+            </span>
+            <span className="hidden sm:inline font-mono text-[10px] uppercase tracking-[0.22em] text-ink-muted">
+              production · {property.id.slice(0, 8)}
+            </span>
+          </Link>
+          <Link
+            href="/"
+            className="font-mono text-[11px] uppercase tracking-[0.18em] text-ink-dim hover:text-accent transition-colors"
+          >
+            ← back to bay
           </Link>
         </div>
+      </header>
 
-        {/* Header: title + status + step indicator. */}
-        <header className="space-y-3">
-          <div className="flex items-baseline justify-between gap-4">
-            <h1 className="text-2xl font-semibold tracking-tight">{property.name}</h1>
-            <div className="flex items-center gap-3">
-              <p className="text-xs text-zinc-500">
-                {property.tone} · status:{" "}
-                <span className="font-medium text-zinc-700 dark:text-zinc-300">
-                  {property.status}
-                </span>
-              </p>
-              <DeletePropertyButton
-                propertyId={property.id}
-                propertyName={property.name}
-                variant="header"
-                redirectHome
-              />
-            </div>
+      <main className="mx-auto max-w-6xl px-6">
+        {/* SLATE HEADER */}
+        <section className="pt-12 pb-10 stagger">
+          <p className="eyebrow">
+            Production card ⁄ created{" "}
+            <span className="text-ink-dim tabular-nums">
+              {new Date(property.createdAt).toLocaleDateString()}
+            </span>
+          </p>
+          <div className="mt-4 flex items-end justify-between gap-6 flex-wrap">
+            <h1 className="font-[family-name:var(--font-bs-display)] font-black uppercase tracking-tight leading-[0.85] text-[clamp(3rem,10vw,8rem)] break-words">
+              {property.name}
+            </h1>
+            <DeletePropertyButton
+              propertyId={property.id}
+              propertyName={property.name}
+              variant="header"
+              redirectHome
+            />
           </div>
+
+          <div className="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-px bg-rule border border-rule">
+            <SlateChip label="Tone" value={property.tone} />
+            <SlateChip label="Status" value={property.status} highlight />
+            <SlateChip
+              label="Renderer"
+              value={activeRenderer === "ai" ? "ai · fal" : "ken burns"}
+            />
+            <SlateChip
+              label="Variations"
+              value={sheets.length.toString().padStart(2, "0")}
+            />
+          </div>
+
           {property.error ? (
-            <p className="text-xs text-red-600 break-all">{property.error}</p>
+            <p className="mt-4 font-mono text-[11px] uppercase tracking-[0.18em] text-accent border border-accent/40 px-4 py-3 break-all">
+              ⚠ err · {property.error}
+            </p>
           ) : null}
+
           <Stepper
             scored={scoredCount}
             total={totalAssets}
             beats={totalBeats}
             clipsActive={renderedActive}
             activeRenderer={activeRenderer}
-            finals={property.finalVideos?.length ?? (property.finalVideoFilename ? 1 : 0)}
+            finals={finals}
           />
-        </header>
+        </section>
 
-        {/* Step 1 — Photos. Action: Score. */}
-        <section className="rounded-xl border border-zinc-200 bg-white p-6 dark:border-zinc-800 dark:bg-zinc-900">
-          <SectionHeader
-            title="1 · Photos"
-            subtitle={`${totalAssets} uploaded · ${scoredCount} scored`}
-            action={<ScoreButton propertyId={property.id} />}
-          />
-          <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-6 gap-3 mt-4">
-            {property.assets.map((asset) => {
-              const url = rawAssetUrl(property.id, asset.filename);
-              const s = asset.score;
-              return (
-                <div
-                  key={asset.id}
-                  className="rounded-md overflow-hidden border border-zinc-200 dark:border-zinc-800"
-                >
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={url} alt="" className="w-full h-24 object-cover" />
-                  <div className="px-2 py-1 text-[10px] flex items-center justify-between">
-                    <span className="truncate text-zinc-500">
-                      {s ? s.roomType : "unscored"}
+        {/* 01 — STILLS */}
+        <SectionShell
+          number="01"
+          title="STILLS"
+          eyebrow={`${totalAssets} loaded · ${scoredCount} scored`}
+          action={<ScoreButton propertyId={property.id} />}
+        >
+          {property.assets.length === 0 ? (
+            <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-ink-muted">
+              [ no stills on this roll ]
+            </p>
+          ) : (
+            <div className="grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-8 gap-2 mt-2">
+              {property.assets.map((asset, i) => {
+                const url = rawAssetUrl(property.id, asset.filename);
+                const s = asset.score;
+                return (
+                  <div
+                    key={asset.id}
+                    className="relative aspect-[3/4] overflow-hidden border border-rule group"
+                  >
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={url}
+                      alt=""
+                      className="w-full h-full object-cover grayscale-[15%] group-hover:grayscale-0 transition-all"
+                    />
+                    <span className="absolute top-1 left-1 font-mono text-[9px] tabular-nums bg-canvas/80 px-1 text-ink">
+                      {(i + 1).toString().padStart(2, "0")}
                     </span>
                     {s ? (
                       <span
                         className={
-                          "rounded px-1 font-mono " +
+                          "absolute bottom-1 right-1 font-mono text-[10px] tabular-nums px-1 " +
                           (s.quality >= 7
-                            ? "bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300"
+                            ? "bg-ok text-canvas"
                             : s.quality >= 4
-                              ? "bg-amber-100 text-amber-700 dark:bg-amber-900/40 dark:text-amber-300"
-                              : "bg-red-100 text-red-700 dark:bg-red-900/40 dark:text-red-300")
+                              ? "bg-accent-2 text-canvas"
+                              : "bg-accent text-canvas")
                         }
                       >
                         {s.quality.toFixed(0)}
                       </span>
+                    ) : (
+                      <span className="absolute bottom-1 right-1 font-mono text-[9px] text-ink-muted bg-canvas/80 px-1">
+                        —
+                      </span>
+                    )}
+                    {s ? (
+                      <span className="absolute bottom-1 left-1 font-mono text-[9px] uppercase text-ink bg-canvas/80 px-1 truncate max-w-[70%]">
+                        {s.roomType}
+                      </span>
                     ) : null}
                   </div>
-                </div>
-              );
-            })}
-          </div>
-        </section>
+                );
+              })}
+            </div>
+          )}
+        </SectionShell>
 
-        {/* Step 2 — Beat sheet variations. Each variation has its own beats + clips. */}
-        <section className="rounded-xl border border-zinc-200 bg-white p-6 dark:border-zinc-800 dark:bg-zinc-900">
-          <SectionHeader
-            title="2 · Beat sheet variations"
-            subtitle={
-              activeSheet
-                ? `${sheets.length} variation${sheets.length === 1 ? "" : "s"} · viewing "${activeSheet.name}" (${activeSheet.scenes.length} scenes, ${totalBeats} shots)`
-                : "Use Direct to write your first script"
-            }
-            action={
-              <DirectButton
-                propertyId={property.id}
-                scoredCount={scoredCount}
-                totalCount={totalAssets}
-                existingCount={sheets.length}
-              />
-            }
-          />
+        {/* 02 — DIRECTION */}
+        <SectionShell
+          number="02"
+          title="DIRECTION"
+          eyebrow={
+            activeSheet
+              ? `${sheets.length} variation${sheets.length === 1 ? "" : "s"} · viewing "${activeSheet.name}" (${activeSheet.scenes.length} scenes, ${totalBeats} shots)`
+              : "Run Direct to write the first script"
+          }
+          action={
+            <DirectButton
+              propertyId={property.id}
+              scoredCount={scoredCount}
+              totalCount={totalAssets}
+              existingCount={sheets.length}
+            />
+          }
+        >
           {sheets.length > 0 ? (
-            <div className="mt-4">
+            <div className="mb-4">
               <VariationsBar
                 propertyId={property.id}
                 sheets={sheets}
@@ -154,50 +199,44 @@ export default async function PropertyPage({
               />
             </div>
           ) : null}
-          <div className="mt-4">
-            {activeSheet ? (
-              <BeatSheetView property={property} />
-            ) : (
-              <p className="text-sm text-zinc-500">
-                Score photos, then click Direct video to generate the first beat sheet.
-                You can add more variations later — each one will use the same photos but
-                with a different angle and script.
-              </p>
-            )}
-          </div>
-        </section>
+          {activeSheet ? (
+            <BeatSheetView property={property} />
+          ) : (
+            <p className="font-mono text-[11px] uppercase tracking-[0.22em] text-ink-muted">
+              [ score stills first · then direct ]
+            </p>
+          )}
+        </SectionShell>
 
-        {/* Step 3 — Produce: render clips for the active renderer + composite. */}
+        {/* 03 — PRODUCE */}
         {activeSheet ? (
-          <section className="rounded-xl border border-zinc-200 bg-white p-6 dark:border-zinc-800 dark:bg-zinc-900">
-            <SectionHeader
-              title="3 · Produce video"
-              subtitle={
-                (activeRenderer === "ai"
-                  ? "Renders fal.ai clips (uses credits), then voices + composites"
-                  : "Renders Ken Burns clips locally (free), then voices + composites") +
-                ` · "${activeSheet.name}"`
-              }
-              action={
-                <ProduceButton
-                  propertyId={property.id}
-                  renderer={activeRenderer}
-                  totalShots={totalBeats}
-                  renderedShots={renderedActive}
-                  quotaRemaining={remaining}
-                />
-              }
-            />
-            <div className="mt-4">
-              <FramingToggle
+          <SectionShell
+            number="03"
+            title="PRODUCE"
+            eyebrow={
+              (activeRenderer === "ai"
+                ? "Render fal.ai clips, voice, composite"
+                : "Render Ken Burns clips locally, voice, composite") +
+              ` · variation "${activeSheet.name}"`
+            }
+            action={
+              <ProduceButton
                 propertyId={property.id}
-                value={property.framingMode ?? "blur"}
+                renderer={activeRenderer}
+                totalShots={totalBeats}
+                renderedShots={renderedActive}
+                quotaRemaining={remaining}
               />
-            </div>
-          </section>
+            }
+          >
+            <FramingToggle
+              propertyId={property.id}
+              value={property.framingMode ?? "blur"}
+            />
+          </SectionShell>
         ) : null}
 
-        {/* Step 5 — Output. */}
+        {/* 04 — OUTPUT */}
         {(() => {
           const list: FinalVideo[] = property.finalVideos ?? [];
           if (list.length === 0 && property.finalVideoFilename) {
@@ -207,29 +246,83 @@ export default async function PropertyPage({
               generatedAt: property.updatedAt,
             });
           }
-          return <FinalVideosList propertyId={property.id} videos={list} />;
+          if (list.length === 0) return null;
+          return (
+            <SectionShell number="04" title="OUTPUT" eyebrow={`${list.length} cut${list.length === 1 ? "" : "s"} on the shelf`}>
+              <FinalVideosList propertyId={property.id} videos={list} />
+            </SectionShell>
+          );
         })()}
+
+        <div className="h-16" />
       </main>
     </div>
   );
 }
 
-function SectionHeader({
+/* ─── parts ─────────────────────────────────────────────────────────── */
+
+function SectionShell({
+  number,
   title,
-  subtitle,
+  eyebrow,
   action,
+  children,
 }: {
+  number: string;
   title: string;
-  subtitle?: string;
+  eyebrow?: string;
   action?: React.ReactNode;
+  children: React.ReactNode;
 }) {
   return (
-    <div className="flex items-start justify-between gap-4">
-      <div>
-        <h2 className="text-lg font-medium">{title}</h2>
-        {subtitle ? <p className="text-xs text-zinc-500 mt-0.5">{subtitle}</p> : null}
+    <section className="border-t border-rule py-10">
+      <div className="grid grid-cols-12 gap-6 mb-6">
+        <div className="col-span-12 lg:col-span-3">
+          <p className="eyebrow mb-2">Step {number}</p>
+          <h2 className="font-[family-name:var(--font-bs-display)] font-black tracking-tight text-5xl leading-[0.9]">
+            <span className="text-ink-muted">{number}</span>
+            <span className="text-accent">⁄</span>
+            <br />
+            {title}
+          </h2>
+          {eyebrow ? (
+            <p className="mt-3 text-xs text-ink-dim leading-relaxed max-w-[28ch]">
+              {eyebrow}
+            </p>
+          ) : null}
+        </div>
+        <div className="col-span-12 lg:col-span-9">
+          {action ? <div className="mb-4 flex justify-end">{action}</div> : null}
+          {children}
+        </div>
       </div>
-      {action}
+    </section>
+  );
+}
+
+function SlateChip({
+  label,
+  value,
+  highlight = false,
+}: {
+  label: string;
+  value: string;
+  highlight?: boolean;
+}) {
+  return (
+    <div className="bg-canvas px-4 py-3">
+      <p className="font-mono text-[9px] uppercase tracking-[0.22em] text-ink-muted">
+        {label}
+      </p>
+      <p
+        className={
+          "font-[family-name:var(--font-bs-display)] font-black uppercase tracking-tight text-2xl mt-1 " +
+          (highlight ? "text-accent" : "text-ink")
+        }
+      >
+        {value}
+      </p>
     </div>
   );
 }
@@ -250,31 +343,36 @@ function Stepper({
   finals: number;
 }) {
   const steps = [
-    { label: "Photos", value: `${total}`, done: total > 0 },
-    { label: "Scored", value: `${scored}/${total}`, done: scored > 0 },
-    { label: "Shots", value: `${beats}`, done: beats > 0 },
-    {
-      label: `Clips (${activeRenderer === "ai" ? "AI" : "KB"})`,
-      value: `${clipsActive}/${beats}`,
-      done: clipsActive > 0,
-    },
-    { label: "Videos", value: `${finals}`, done: finals > 0 },
+    { label: "Stills",  value: `${total.toString().padStart(2, "0")}`,                       done: total > 0       },
+    { label: "Scored",  value: `${scored.toString().padStart(2, "0")}/${total.toString().padStart(2, "0")}`, done: scored > 0      },
+    { label: "Shots",   value: `${beats.toString().padStart(2, "0")}`,                       done: beats > 0       },
+    { label: `Clips (${activeRenderer === "ai" ? "AI" : "KB"})`, value: `${clipsActive.toString().padStart(2, "0")}/${beats.toString().padStart(2, "0")}`, done: clipsActive > 0 },
+    { label: "Cuts",    value: `${finals.toString().padStart(2, "0")}`,                      done: finals > 0      },
   ];
   return (
-    <ol className="flex items-center gap-2 overflow-x-auto text-xs">
+    <ol className="mt-6 flex items-stretch gap-px overflow-x-auto bg-rule border border-rule">
       {steps.map((s, i) => (
         <li
           key={s.label}
           className={
-            "flex items-center gap-2 rounded-md border px-3 py-1.5 whitespace-nowrap " +
-            (s.done
-              ? "border-emerald-300 bg-emerald-50 text-emerald-800 dark:border-emerald-800 dark:bg-emerald-900/20 dark:text-emerald-300"
-              : "border-zinc-200 bg-zinc-50 text-zinc-500 dark:border-zinc-800 dark:bg-zinc-950")
+            "flex-1 min-w-[120px] bg-canvas px-3 py-3 relative " +
+            (s.done ? "" : "opacity-60")
           }
         >
-          <span className="font-medium">{s.label}</span>
-          <span className="font-mono">{s.value}</span>
-          {i < steps.length - 1 ? <span className="text-zinc-400">→</span> : null}
+          <p className="font-mono text-[9px] uppercase tracking-[0.22em] text-ink-muted">
+            <span className="text-ink-dim mr-1">0{i + 1}</span> {s.label}
+          </p>
+          <p
+            className={
+              "mt-1 font-[family-name:var(--font-bs-display)] font-black text-2xl tracking-tight tabular-nums " +
+              (s.done ? "text-ink" : "text-ink-muted")
+            }
+          >
+            {s.value}
+          </p>
+          {s.done ? (
+            <span className="absolute top-2 right-2 w-1.5 h-1.5 rounded-full bg-ok" />
+          ) : null}
         </li>
       ))}
     </ol>

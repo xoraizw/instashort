@@ -37,8 +37,11 @@ yarn-error.log*
 .vercel
 
 # local app data
-/data
-/storage
+# (intentionally tracked in this fork — ships demo properties + rendered videos
+# so cloners get a populated rig out of the box. Re-add to .gitignore if you
+# want to keep your local data private.)
+# /data
+# /storage
 
 # Claude Code local settings (machine-specific; may contain dev-time secrets in
 # permission allowlists)

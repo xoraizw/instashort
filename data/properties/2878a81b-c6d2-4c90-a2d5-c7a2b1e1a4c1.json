@@ -1,0 +1,4472 @@
+{
+  "id": "2878a81b-c6d2-4c90-a2d5-c7a2b1e1a4c1",
+  "name": "Test",
+  "tone": "family",
+  "targetSeconds": 15,
+  "assets": [
+    {
+      "id": "f0aded4a-fe15-4d9c-8355-5309cd636904",
+      "filename": "f0aded4a-fe15-4d9c-8355-5309cd636904.jpg",
+      "originalName": "0-living-room5.087b2c6f-fb51-4494-90b3-d326d3c94ec9.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 75841,
+      "uploadedAt": "2026-04-27T16:35:06.637Z",
+      "score": {
+        "roomType": "living_room",
+        "quality": 5,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "A living room featuring a dark sofa, two dark armchairs, a coffee table, a TV console with a plant, and an entry door.",
+        "notes": "Leaning walls, blown out window, ceiling fan light on"
+      }
+    },
+    {
+      "id": "76740cb7-e76b-44b7-aa87-ce552d5500e9",
+      "filename": "76740cb7-e76b-44b7-aa87-ce552d5500e9.jpg",
+      "originalName": "1.f1fa3c78-0459-47fd-9eb4-f08a248744c3.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 78667,
+      "uploadedAt": "2026-04-27T16:35:06.676Z",
+      "score": {
+        "roomType": "kitchen",
+        "quality": 6,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "A clean, modern kitchen featuring white cabinets, stainless steel appliances, and dark wood-look flooring.",
+        "notes": "wide-angle distortion"
+      }
+    },
+    {
+      "id": "cfa15e1c-d0b5-4471-9f45-4a07c7169d36",
+      "filename": "cfa15e1c-d0b5-4471-9f45-4a07c7169d36.jpg",
+      "originalName": "2.16fab24f-9392-43b1-a796-12ed91130b1f.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 67611,
+      "uploadedAt": "2026-04-27T16:35:06.691Z",
+      "score": {
+        "roomType": "kitchen",
+        "quality": 4,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "A kitchen featuring white cabinets, stainless steel appliances, and dark wood-look flooring.",
+        "notes": "clutter on counter, blinds visible in window, fridge partially cropped"
+      }
+    },
+    {
+      "id": "4176ef56-3688-4e8a-81d9-7f5a8f46e9ed",
+      "filename": "4176ef56-3688-4e8a-81d9-7f5a8f46e9ed.jpg",
+      "originalName": "2-kitchen4.b40b8bc0-23a2-4cc3-9090-78d8d7d3b4b7.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 81110,
+      "uploadedAt": "2026-04-27T16:35:06.703Z",
+      "score": {
+        "roomType": "kitchen",
+        "quality": 5,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "A modern kitchen featuring white cabinets, stainless steel appliances, dark wood-look flooring, and a small dining table in the foreground.",
+        "notes": "Clutter on counter, awkward foreground element (table), slightly high angle."
+      }
+    },
+    {
+      "id": "83d3c3d3-f681-4745-8b18-92e0fb15a138",
+      "filename": "83d3c3d3-f681-4745-8b18-92e0fb15a138.jpg",
+      "originalName": "3-wd2.d685ddab-2471-4be2-b28d-5ed90382d8dc.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 25842,
+      "uploadedAt": "2026-04-27T16:35:06.714Z",
+      "score": {
+        "roomType": "other",
+        "quality": 4,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "A white washer and dryer are neatly placed in a small laundry closet with a shelf above.",
+        "notes": "Tight framing; door frame partially visible on the right."
+      }
+    },
+    {
+      "id": "6cef39d6-efbe-42ec-b16e-bc8a8c10ae1c",
+      "filename": "6cef39d6-efbe-42ec-b16e-bc8a8c10ae1c.jpg",
+      "originalName": "6.5daca65f-c199-4318-a037-4b3753cd7b9c.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 98541,
+      "uploadedAt": "2026-04-27T16:35:06.726Z",
+      "score": {
+        "roomType": "living_room",
+        "quality": 5,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "A wide shot of a staged open-concept living room with a gray sofa, coffee table, and two black chairs, extending into a dining area and kitchen.",
+        "notes": "wide-angle distortion, flat lighting, ceiling fan partially cut off"
+      }
+    },
+    {
+      "id": "8c3d7dff-0bc6-4a9e-a848-2aa8e4d9486a",
+      "filename": "8c3d7dff-0bc6-4a9e-a848-2aa8e4d9486a.jpg",
+      "originalName": "8.83bba2e3-f021-4088-a4a4-8f853e7c7723.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 105551,
+      "uploadedAt": "2026-04-27T16:35:06.740Z",
+      "score": {
+        "roomType": "living_room",
+        "quality": 6,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "A staged living room features a gray sofa, coffee table, wall-mounted TV, and a window with blinds.",
+        "notes": "Lighting is a bit flat, could benefit from additional fill light."
+      }
+    },
+    {
+      "id": "2e48097a-e8f9-4902-8351-2b0d8788eeeb",
+      "filename": "2e48097a-e8f9-4902-8351-2b0d8788eeeb.jpg",
+      "originalName": "9.ee986332-cdc2-4e40-b7d1-022c5731e525.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 109237,
+      "uploadedAt": "2026-04-27T16:35:06.756Z",
+      "score": {
+        "roomType": "bedroom",
+        "quality": 6,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "A well-lit bedroom features a bed with patterned bedding, two nightstands with lamps, a potted plant, and a framed picture on the wall.",
+        "notes": "Shadows from blinds are visible on the wall."
+      }
+    },
+    {
+      "id": "8eb91634-416d-4623-8d15-c585c99b1df8",
+      "filename": "8eb91634-416d-4623-8d15-c585c99b1df8.jpg",
+      "originalName": "10.d850b1c5-0202-4cc4-a982-24372900850b.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 154751,
+      "uploadedAt": "2026-04-27T16:35:06.769Z",
+      "score": {
+        "roomType": "exterior",
+        "quality": 5,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "A splash pad with colorful water features sits in front of a multi-story apartment building under a bright blue sky.",
+        "notes": "harsh midday sun, overexposed sky"
+      }
+    },
+    {
+      "id": "9ce7ed10-3d5a-4bf9-8cac-bbb3947ab341",
+      "filename": "9ce7ed10-3d5a-4bf9-8cac-bbb3947ab341.jpg",
+      "originalName": "2020-03-17 (1).jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 113723,
+      "uploadedAt": "2026-04-27T16:35:06.784Z",
+      "score": {
+        "roomType": "exterior",
+        "quality": 4,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "An exterior view of a multi-story apartment complex with gray siding, white trim, black exterior staircases, and a concrete parking lot with disabled parking spaces.",
+        "notes": "tilted horizon, overcast sky, prominent parking lot"
+      }
+    },
+    {
+      "id": "0ccb7a1f-ed9e-4031-bac6-877d76a25cdc",
+      "filename": "0ccb7a1f-ed9e-4031-bac6-877d76a25cdc.jpg",
+      "originalName": "2023-02-16.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 103859,
+      "uploadedAt": "2026-04-27T16:35:06.797Z",
+      "score": {
+        "roomType": "exterior",
+        "quality": 6,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "A symmetrical, head-on view of a three-story blue apartment building with white trim and black exterior stairs.",
+        "notes": "Centered composition, excessive sky, some harsh shadows from the stairs."
+      }
+    },
+    {
+      "id": "de3212d2-8788-4be5-834f-268e2ee4c0a6",
+      "filename": "de3212d2-8788-4be5-834f-268e2ee4c0a6.jpg",
+      "originalName": "Copy of esperanza.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 82891,
+      "uploadedAt": "2026-04-27T16:35:06.809Z",
+      "score": {
+        "roomType": "exterior",
+        "quality": 3,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "A panoramic view of an apartment complex with multiple buildings and a large parking lot under a setting sun.",
+        "notes": "tilted horizon, harsh backlight, lens flare, sun directly in frame, panoramic distortion"
+      }
+    },
+    {
+      "id": "dc4b0848-d6eb-444f-b9ac-98cd44e2d1d1",
+      "filename": "dc4b0848-d6eb-444f-b9ac-98cd44e2d1d1.jpg",
+      "originalName": "Copy of esperanza-ar.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 53304,
+      "uploadedAt": "2026-04-27T16:35:06.828Z",
+      "score": {
+        "roomType": "exterior",
+        "quality": 4,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "An aerial view of an apartment complex with multiple buildings and a parking lot filled with cars under a clear sky.",
+        "notes": "high horizon, awkward perspective, harsh shadows on buildings, parking lot clutter"
+      }
+    },
+    {
+      "id": "efd11047-14ba-4d92-b410-7d2e35df9029",
+      "filename": "efd11047-14ba-4d92-b410-7d2e35df9029.png",
+      "originalName": "Generated Image March 07, 2026 - 10_37PM.png",
+      "mimeType": "image/png",
+      "sizeBytes": 2045697,
+      "uploadedAt": "2026-04-27T16:35:06.849Z",
+      "score": {
+        "roomType": "bedroom",
+        "quality": 5,
+        "isHero": false,
+        "hasPeople": true,
+        "isBlurry": false,
+        "description": "A bedroom features a bed with a person sleeping, two nightstands with lamps, a large potted plant, and a framed artwork on the wall.",
+        "notes": "Presence of a person in the bed is unsuitable for real estate photography; distracting shadows from blinds on the wall."
+      }
+    },
+    {
+      "id": "8ebfa789-8634-4db7-8612-63591af3d974",
+      "filename": "8ebfa789-8634-4db7-8612-63591af3d974.jpg",
+      "originalName": "IMG_8973.jpg",
+      "mimeType": "image/jpeg",
+      "sizeBytes": 43560,
+      "uploadedAt": "2026-04-27T16:35:06.862Z"
+    },
+    {
+      "id": "167432d3-8b49-4f97-80c3-eea790d6c26f",
+      "filename": "167432d3-8b49-4f97-80c3-eea790d6c26f.png",
+      "originalName": "Logo - Esperanza - Color.png",
+      "mimeType": "image/png",
+      "sizeBytes": 66542,
+      "uploadedAt": "2026-04-27T16:35:06.873Z",
+      "score": {
+        "roomType": "other",
+        "quality": 8,
+        "isHero": false,
+        "hasPeople": false,
+        "isBlurry": false,
+        "description": "A logo for 'Esperanza at Queenston' featuring a blue stylized plant or fountain graphic above the text.",
+        "notes": "This is a logo, not a property photo."
+      }
+    }
+  ],
+  "status": "directed",
+  "createdAt": "2026-04-27T16:35:06.874Z",
+  "updatedAt": "2026-06-27T14:06:54.629Z",
+  "beatSheet": {
+    "id": "60b2a383-9c32-4d7e-859c-0abc08a0ff32",
+    "name": "Variation 10",
+    "createdAt": "2026-06-27T12:30:06.107Z",
+    "targetSeconds": 30,
+    "hookLine": "Imagine your family enjoying everyday moments in this beautiful home!",
+    "voiceStyle": "warm female narrator, brisk pace",
+    "closingCta": "Schedule your visit today!",
+    "scenes": [
+      {
+        "id": "scene1",
+        "label": "Exterior View",
+        "voiceover": "Welcome to this charming multi-story apartment, where family memories await.",
+        "caption": "A welcoming apartment complex with a splash pad.",
+        "shots": [
+          {
+            "id": "scene1-shot1",
+            "assetId": "0ccb7a1f-ed9e-4031-bac6-877d76a25cdc",
+            "crop": "full",
+            "motion": "dolly_through",
+            "motionStrength": 1.5,
+            "durationSeconds": 3
+          },
+          {
+            "id": "scene1-shot2",
+            "assetId": "8eb91634-416d-4623-8d15-c585c99b1df8",
+            "crop": "left",
+            "motion": "slow_pan_left",
+            "motionStrength": 1.3,
+            "durationSeconds": 3
+          },
+          {
+            "id": "scene1-shot3",
+            "assetId": "9ce7ed10-3d5a-4bf9-8cac-bbb3947ab341",
+            "crop": "right",
+            "motion": "pull_back",
+            "motionStrength": 1.4,
+            "durationSeconds": 3
+          }
+        ]
+      },
+      {
+        "id": "scene2",
+        "label": "Living Room",
+        "voiceover": "Step inside the inviting living room, designed for family gatherings and cozy nights.",
+        "caption": "Spacious living area perfect for family gatherings.",
+        "shots": [
+          {
+            "id": "scene2-shot1",
+            "assetId": "6cef39d6-efbe-42ec-b16e-bc8a8c10ae1c",
+            "crop": "full",
+            "motion": "push_in",
+            "motionStrength": 1.6,
+            "durationSeconds": 3
+          },
+          {
+            "id": "scene2-shot2",
+            "assetId": "f0aded4a-fe15-4d9c-8355-5309cd636904",
+            "crop": "left",
+            "motion": "tilt_down",
+            "motionStrength": 1.5,
+            "durationSeconds": 3
+          },
+          {
+            "id": "scene2-shot3",
+            "assetId": "8c3d7dff-0bc6-4a9e-a848-2aa8e4d9486a",
+            "crop": "center",
+            "motion": "slow_pan_right",
+            "motionStrength": 1.4,
+            "durationSeconds": 3
+          }
+        ]
+      },
+      {
+        "id": "scene3",
+        "label": "Kitchen",
+        "voiceover": "This modern kitchen blends functionality with style, perfect for family meals and culinary adventures.",
+        "caption": "Modern kitchen with sleek appliances and space.",
+        "shots": [
+          {
+            "id": "scene3-shot1",
+            "assetId": "76740cb7-e76b-44b7-aa87-ce552d5500e9",
+            "crop": "full",
+            "motion": "dolly_through",
+            "motionStrength": 1.7,
+            "durationSeconds": 3
+          },
+          {
+            "id": "scene3-shot2",
+            "assetId": "4176ef56-3688-4e8a-81d9-7f5a8f46e9ed",
+            "crop": "right",
+            "motion": "push_in",
+            "motionStrength": 1.6,
+            "durationSeconds": 3
+          },
+          {
+            "id": "scene3-shot3",
+            "assetId": "cfa15e1c-d0b5-4471-9f45-4a07c7169d36",
+            "crop": "left",
+            "motion": "tilt_up",
+            "motionStrength": 1.5,
+            "durationSeconds": 3
+          }
+        ]
+      },
+      {
+        "id": "scene4",
+        "label": "Primary Bedroom",
+        "voiceover": "Relax in the spacious primary bedroom, your personal retreat after a busy day.",
+        "caption": "Bright bedroom with cozy decor and natural light.",
+        "shots": [
+          {
+            "id": "scene4-shot1",
+            "assetId": "2e48097a-e8f9-4902-8351-2b0d8788eeeb",
+            "crop": "full",
+            "motion": "push_in",
+            "motionStrength": 1.5,
+            "durationSeconds": 3
+          },
+          {
+            "id": "scene4-shot2",
+            "assetId": "efd11047-14ba-4d92-b410-7d2e35df9029",
+            "crop": "detail",
+            "motion": "tilt_down",
+            "motionStrength": 1.4,
+            "durationSeconds": 3
+          }
+        ]
+      },
+      {
+        "id": "scene5",
+        "label": "Laundry Room",
+        "voiceover": "And don’t forget the convenient laundry area, making chores a breeze.",
+        "caption": "Compact laundry closet for convenience.",
+        "shots": [
+          {
+            "id": "scene5-shot1",
+            "assetId": "83d3c3d3-f681-4745-8b18-92e0fb15a138",
+            "crop": "full",
+            "motion": "pull_back",
+            "motionStrength": 1.3,
+            "durationSeconds": 3
+          }
+        ]
+      },
+      {
+        "id": "scene6",
+        "label": "Community Space",
+        "voiceover": "Outside, enjoy the community splash pad, perfect for family fun on warm days.",
+        "caption": "Community splash pad for outdoor enjoyment.",
+        "shots": [
+          {
+            "id": "scene6-shot1",
+            "assetId": "8eb91634-416d-4623-8d15-c585c99b1df8",
+            "crop": "full",
+            "motion": "dolly_through",
+            "motionStrength": 1.6,
+            "durationSeconds": 3
+          },
+          {
+            "id": "scene6-shot2",
+            "assetId": "de3212d2-8788-4be5-834f-268e2ee4c0a6",
+            "crop": "top",
+            "motion": "slow_pan_right",
+            "motionStrength": 1.5,
+            "durationSeconds": 3
+          }
+        ]
+      }
+    ]
+  },
+  "captionSettings": {
+    "fontFamily": "poppins",
+    "fontSize": 40,
+    "bold": false,
+    "underline": false,
+    "positionMode": "static",
+    "style": "kinetic"
+  },
+  "finalVideos": [
+    {
+      "id": "41498ea1-a4d0-498d-b87b-ee7b6f2eebbc",
+      "filename": "final-1780338712959.mp4",
+      "generatedAt": "2026-06-01T18:31:59.356Z",
+      "captionSettings": {
+        "fontFamily": "poppins",
+        "fontSize": 40,
+        "bold": false,
+        "underline": false,
+        "positionMode": "static",
+        "style": "kinetic"
+      },
+      "renderer": "ai",
+      "beatSheetId": "44ca5e78-d07e-49a9-be0a-5736a33c391d",
+      "beatSheetName": "Variation 4",
+      "framingMode": "blur",
+      "costUsd": 2.75
+    },
+    {
+      "id": "c5ce671c-93a6-4fef-9574-dbe512179b54",
+      "filename": "final-1780338490948.mp4",
+      "generatedAt": "2026-06-01T18:28:13.567Z",
+      "captionSettings": {
+        "fontFamily": "poppins",
+        "fontSize": 40,
+        "bold": false,
+        "underline": false,
+        "positionMode": "static",
+        "style": "kinetic"
+      },
+      "renderer": "ai",
+      "beatSheetId": "df985a2d-2be2-4b5c-a8e8-6da5b9c207f1",
+      "beatSheetName": "Variation 6",
+      "framingMode": "blur",
+      "costUsd": 4
+    },
+    {
+      "id": "e8b6f8d2-8835-4158-8483-dba4f51b21c8",
+      "filename": "final-1780058063261.mp4",
+      "generatedAt": "2026-05-29T12:34:28.223Z",
+      "captionSettings": {
+        "fontFamily": "poppins",
+        "fontSize": 40,
+        "bold": false,
+        "underline": false,
+        "positionMode": "static",
+        "style": "kinetic"
+      },
+      "renderer": "ai",
+      "beatSheetId": "0511af34-0528-4fd8-ae1b-3694146cd22d",
+      "beatSheetName": "Variation 5",
+      "framingMode": "blur",
+      "costUsd": 3.75
+    },
+    {
+      "id": "94bb067b-00b5-4e1c-8127-42681a16bc08",
+      "filename": "final-1780057823687.mp4",
+      "generatedAt": "2026-05-29T12:30:29.662Z",
+      "captionSettings": {
+        "fontFamily": "poppins",
+        "fontSize": 40,
+        "bold": false,
+        "underline": false,
+        "positionMode": "static",
+        "style": "kinetic"
+      },
+      "renderer": "ai",
+      "beatSheetId": "0511af34-0528-4fd8-ae1b-3694146cd22d",
+      "beatSheetName": "Variation 5",
+      "framingMode": "fill",
+      "costUsd": 3.75
+    },
+    {
+      "id": "678144ac-feed-46f7-9415-7c49f4a7a0a2",
+      "filename": "final-1780052257369.mp4",
+      "generatedAt": "2026-05-29T10:57:43.072Z",
+      "captionSettings": {
+        "fontFamily": "poppins",
+        "fontSize": 40,
+        "bold": false,
+        "underline": false,
+        "positionMode": "static",
+        "style": "kinetic"
+      },
+      "renderer": "ai",
+      "beatSheetId": "0511af34-0528-4fd8-ae1b-3694146cd22d",
+      "beatSheetName": "Variation 5",
+      "costUsd": 3.75
+    },
+    {
+      "id": "7c63f43a-68fe-4424-9707-3783b820e0e2",
+      "filename": "final-1780052095601.mp4",
+      "generatedAt": "2026-05-29T10:55:00.437Z",
+      "captionSettings": {
+        "fontFamily": "poppins",
+        "fontSize": 40,
+        "bold": false,
+        "underline": false,
+        "positionMode": "static",
+        "style": "kinetic"
+      },
+      "renderer": "ai",
+      "beatSheetId": "0511af34-0528-4fd8-ae1b-3694146cd22d",
+      "beatSheetName": "Variation 5",
+      "costUsd": 3.75
+    },
+    {
+      "id": "cb08e7ed-7d81-44ff-9313-6b46c3948896",
+      "filename": "final-1780051946374.mp4",
+      "generatedAt": "2026-05-29T10:52:32.131Z",
+      "captionSettings": {
+        "fontFamily": "poppins",
+        "fontSize": 40,
+        "bold": false,
+        "underline": false,
+        "positionMode": "static",
+        "style": "kinetic"
+      },
+      "renderer": "ai",
+      "beatSheetId": "39c3f2b0-f393-4797-abbd-da32e70154bb",
+      "beatSheetName": "Variation 9",
+      "costUsd": 3.5
+    },
+    {
+      "id": "8bc02b04-c63d-4a25-a2ac-174e3a20b598",
+      "filename": "final-1780051731367.mp4",
+      "generatedAt": "2026-05-29T10:48:58.016Z",
+      "captionSettings": {
+        "fontFamily": "poppins",
+        "fontSize": 40,
+        "bold": false,
+        "underline": false,
+        "positionMode": "static",
+        "style": "kinetic"
+      },
+      "renderer": "ai",
+      "beatSheetId": "39c3f2b0-f393-4797-abbd-da32e70154bb",
+      "beatSheetName": "Variation 9",
+      "costUsd": 3.5
+    },
+    {
+      "id": "17a96048-a0ac-43e9-b758-003f0af9f16a",
+      "filename": "final-1780050984017.mp4",
+      "generatedAt": "2026-05-29T10:36:29.541Z",
+      "captionSettings": {
+        "fontFamily": "poppins",
+        "fontSize": 40,
+        "bold": false,
+        "underline": false,
+        "positionMode": "static",
+        "style": "kinetic"
+      },
+      "renderer": "ai",
+      "beatSheetId": "39c3f2b0-f393-4797-abbd-da32e70154bb",
+      "beatSheetName": "Variation 9",
+      "costUsd": 3.5
+    },
+    {
+      "id": "d4199f98-0b91-43db-a13e-80181948945c",
+      "filename": "final-1780002067690.mp4",
+      "generatedAt": "2026-05-28T21:01:13.581Z",
+      "captionSettings": {
+        "fontFamily": "poppins",
+        "fontSize": 40,
+        "bold": false,
+        "underline": false,
+        "positionMode": "static"
+      },
+      "renderer": "ai",
+      "beatSheetId": "39c3f2b0-f393-4797-abbd-da32e70154bb",
+      "beatSheetName": "Variation 9",
+      "costUsd": 3.5
+    },
+    {
+      "id": "dae40e9c-62a1-49c1-9c4f-736dd9c65968",
+      "filename": "final-1780000667747.mp4",
+      "generatedAt": "2026-05-28T20:37:50.863Z",
+      "captionSettings": {
+        "fontFamily": "poppins",
+        "fontSize": 40,
+        "bold": false,
+        "underline": false,
+        "positionMode": "static"
+      },
+      "renderer": "ai",
+      "beatSheetId": "020fd3b8-c7dd-46c4-8c07-14bef6fe93c8",
+      "beatSheetName": "Variation 8",
+      "costUsd": 3.75
+    },
+    {
+      "id": "b7d877fc-2967-4d55-8ecb-b5832dbbd3bc",
+      "filename": "final-1779998622230.mp4",
+      "generatedAt": "2026-05-28T20:03:46.110Z",
+      "captionSettings": {
+        "fontFamily": "poppins",
+        "fontSize": 40,
+        "bold": false,
+        "underline": false,
+        "positionMode": "static"
+      },
+      "renderer": "ai",
+      "beatSheetId": "df985a2d-2be2-4b5c-a8e8-6da5b9c207f1",
+      "beatSheetName": "Variation 6",
+      "costUsd": 4
+    },
+    {
+      "id": "01f9adf0-6e9a-4f38-920c-577c2498e196",
+      "filename": "final-1779988296098.mp4",
+      "generatedAt": "2026-05-28T17:11:41.095Z",
+      "captionSettings": {
+        "fontFamily": "poppins",
+        "fontSize": 40,
+        "bold": false,
+        "underline": false,
+        "positionMode": "static"
+      },
+      "renderer": "ai",
+      "beatSheetId": "0511af34-0528-4fd8-ae1b-3694146cd22d",
+      "beatSheetName": "Variation 5",
+      "costUsd": 3.75
+    },
+    {
+      "id": "0ba7efa9-4b3a-44a2-834e-1624ebacb72e",
+      "filename": "final-1779979627980.mp4",
+      "generatedAt": "2026-05-28T14:47:14.531Z",
+      "captionSettings": {
+        "fontFamily": "poppins",
+        "fontSize": 40,
+        "bold": false,
+        "underline": false,
+        "positionMode": "dynamic"
+      },
+      "renderer": "ai",
+      "beatSheetId": "44ca5e78-d07e-49a9-be0a-5736a33c391d",
+      "beatSheetName": "Variation 4",
+      "costUsd": 2.75
+    },
+    {
+      "id": "edcc8552-b76a-4604-aa33-4375c1e2dcc8",
+      "filename": "final-1779978232459.mp4",
+      "generatedAt": "2026-05-28T14:23:57.427Z",
+      "captionSettings": {
+        "fontFamily": "poppins",
+        "fontSize": 40,
+        "bold": false,
+        "underline": false,
+        "positionMode": "dynamic"
+      },
+      "renderer": "kenburns",
+      "beatSheetId": "ddc5d49b-2cec-41e9-809a-f6da3c7a74a8",
+      "beatSheetName": "Variation 3",
+      "costUsd": 0
+    },
+    {
+      "id": "318eb4e0-86da-454d-8055-4f09902a7805",
+      "filename": "final-1779956701671.mp4",
+      "generatedAt": "2026-05-28T08:25:05.481Z",
+      "captionSettings": {
+        "fontFamily": "poppins",
+        "fontSize": 40,
+        "bold": false,
+        "underline": false,
+        "positionMode": "dynamic"
+      },
+      "renderer": "ai",
+      "beatSheetId": "legacy",
+      "beatSheetName": "Variation 1",
+      "costUsd": 8
+    }
+  ],
+  "activeRenderer": "ai",
+  "beatSheets": [
+    {
+      "id": "legacy",
+      "name": "Variation 1",
+      "createdAt": "2026-04-27T16:35:06.874Z",
+      "hookLine": "Your new family home awaits!",
+      "beats": [
+        {
+          "id": "beat1",
+          "startAssetId": "0ccb7a1f-ed9e-4031-bac6-877d76a25cdc",
+          "motion": "pull_back",
+          "durationSeconds": 3.5,
+          "voiceover": "Welcome to your potential new home, perfect for families.",
+          "caption": "Three-story blue apartment building with white trim.",
+          "audioFilename": "beat1.mp3",
+          "audioDurationSeconds": 3.84,
+          "aiClipFilename": "beat1-ai.mp4",
+          "estimatedCostUsd": 1.6
+        },
+        {
+          "id": "beat2",
+          "startAssetId": "8c3d7dff-0bc6-4a9e-a848-2aa8e4d9486a",
+          "motion": "slow_pan_right",
+          "durationSeconds": 3.5,
+          "voiceover": "Imagine cozy family nights in this spacious living area.",
+          "caption": "Staged living room with gray sofa and wall-mounted TV.",
+          "kenburnsClipFilename": "beat2.mp4",
+          "audioFilename": "beat2.mp3",
+          "audioDurationSeconds": 4.46,
+          "aiClipFilename": "beat2-ai.mp4",
+          "estimatedCostUsd": 1.6
+        },
+        {
+          "id": "beat3",
+          "startAssetId": "76740cb7-e76b-44b7-aa87-ce552d5500e9",
+          "motion": "push_in",
+          "durationSeconds": 3,
+          "voiceover": "The modern kitchen is ready for all your culinary adventures.",
+          "caption": "Clean, modern kitchen with white cabinets and stainless steel appliances.",
+          "kenburnsClipFilename": "beat3.mp4",
+          "audioFilename": "beat3.mp3",
+          "audioDurationSeconds": 3.89,
+          "aiClipFilename": "beat3-ai.mp4",
+          "estimatedCostUsd": 1.6
+        },
+        {
+          "id": "beat4",
+          "startAssetId": "2e48097a-e8f9-4902-8351-2b0d8788eeeb",
+          "motion": "static",
+          "durationSeconds": 2.5,
+          "voiceover": "Relax and recharge in this peaceful, well-lit bedroom.",
+          "caption": "Well-lit bedroom with patterned bedding and two nightstands.",
+          "kenburnsClipFilename": "beat4.mp4",
+          "audioFilename": "beat4.mp3",
+          "audioDurationSeconds": 4.1,
+          "aiClipFilename": "beat4-ai.mp4",
+          "estimatedCostUsd": 1.6
+        },
+        {
+          "id": "beat5",
+          "startAssetId": "8eb91634-416d-4623-8d15-c585c99b1df8",
+          "motion": "tilt_up",
+          "durationSeconds": 2.5,
+          "voiceover": "Enjoy fun-filled days at the community splash pad.",
+          "caption": "Colorful splash pad in front of a multi-story apartment building.",
+          "kenburnsClipFilename": "beat5.mp4",
+          "audioFilename": "beat5.mp3",
+          "audioDurationSeconds": 3.53,
+          "aiClipFilename": "beat5-ai.mp4",
+          "estimatedCostUsd": 1.6
+        }
+      ],
+      "closingCta": "Schedule your visit today!",
+      "voiceStyle": "Warm, friendly female narrator",
+      "scenes": [
+        {
+          "id": "scene1",
+          "label": "Three-story blue apartment building with",
+          "voiceover": "Welcome to your potential new home, perfect for families.",
+          "caption": "Three-story blue apartment building with white trim.",
+          "audioFilename": "beat1.mp3",
+          "audioDurationSeconds": 3.84,
+          "shots": [
+            {
+              "id": "scene1-shot1",
+              "assetId": "0ccb7a1f-ed9e-4031-bac6-877d76a25cdc",
+              "crop": "full",
+              "motion": "pull_back",
+              "motionStrength": 1,
+              "durationSeconds": 3.5,
+              "aiClipFilename": "beat1-ai.mp4",
+              "estimatedCostUsd": 1.6
+            }
+          ]
+        },
+        {
+          "id": "scene2",
+          "label": "Staged living room with gray sofa and wa",
+          "voiceover": "Imagine cozy family nights in this spacious living area.",
+          "caption": "Staged living room with gray sofa and wall-mounted TV.",
+          "audioFilename": "beat2.mp3",
+          "audioDurationSeconds": 4.46,
+          "shots": [
+            {
+              "id": "scene2-shot1",
+              "assetId": "8c3d7dff-0bc6-4a9e-a848-2aa8e4d9486a",
+              "crop": "full",
+              "motion": "slow_pan_right",
+              "motionStrength": 1,
+              "durationSeconds": 3.5,
+              "kenburnsClipFilename": "beat2.mp4",
+              "aiClipFilename": "beat2-ai.mp4",
+              "estimatedCostUsd": 1.6
+            }
+          ]
+        },
+        {
+          "id": "scene3",
+          "label": "Clean, modern kitchen with white cabinet",
+          "voiceover": "The modern kitchen is ready for all your culinary adventures.",
+          "caption": "Clean, modern kitchen with white cabinets and stainless steel appliances.",
+          "audioFilename": "beat3.mp3",
+          "audioDurationSeconds": 3.89,
+          "shots": [
+            {
+              "id": "scene3-shot1",
+              "assetId": "76740cb7-e76b-44b7-aa87-ce552d5500e9",
+              "crop": "full",
+              "motion": "push_in",
+              "motionStrength": 1,
+              "durationSeconds": 3,
+              "kenburnsClipFilename": "beat3.mp4",
+              "aiClipFilename": "beat3-ai.mp4",
+              "estimatedCostUsd": 1.6
+            }
+          ]
+        },
+        {
+          "id": "scene4",
+          "label": "Well-lit bedroom with patterned bedding ",
+          "voiceover": "Relax and recharge in this peaceful, well-lit bedroom.",
+          "caption": "Well-lit bedroom with patterned bedding and two nightstands.",
+          "audioFilename": "beat4.mp3",
+          "audioDurationSeconds": 4.1,
+          "shots": [
+            {
+              "id": "scene4-shot1",
+              "assetId": "2e48097a-e8f9-4902-8351-2b0d8788eeeb",
+              "crop": "full",
+              "motion": "static",
+              "motionStrength": 1,
+              "durationSeconds": 2.5,
+              "kenburnsClipFilename": "beat4.mp4",
+              "aiClipFilename": "beat4-ai.mp4",
+              "estimatedCostUsd": 1.6
+            }
+          ]
+        },
+        {
+          "id": "scene5",
+          "label": "Colorful splash pad in front of a multi-",
+          "voiceover": "Enjoy fun-filled days at the community splash pad.",
+          "caption": "Colorful splash pad in front of a multi-story apartment building.",
+          "audioFilename": "beat5.mp3",
+          "audioDurationSeconds": 3.53,
+          "shots": [
+            {
+              "id": "scene5-shot1",
+              "assetId": "8eb91634-416d-4623-8d15-c585c99b1df8",
+              "crop": "full",
+              "motion": "tilt_up",
+              "motionStrength": 1,
+              "durationSeconds": 2.5,
+              "kenburnsClipFilename": "beat5.mp4",
+              "aiClipFilename": "beat5-ai.mp4",
+              "estimatedCostUsd": 1.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "28a37523-48e9-4a6e-9e31-d81c96565097",
+      "name": "Variation 2",
+      "createdAt": "2026-05-28T14:20:09.029Z",
+      "targetSeconds": 30,
+      "hookLine": "Find your family's next adventure here!",
+      "voiceStyle": "warm female narrator, brisk pace",
+      "closingCta": "Schedule your visit today!",
+      "scenes": [
+        {
+          "id": "scene1",
+          "label": "Exterior View",
+          "voiceover": "Welcome to Esperanza at Queenston, where your family's next adventure begins right outside your door.",
+          "caption": "Welcoming entrance to the community.",
+          "shots": [
+            {
+              "id": "scene1-shot1",
+              "assetId": "0ccb7a1f-ed9e-4031-bac6-877d76a25cdc",
+              "crop": "full",
+              "motion": "tilt_up",
+              "motionStrength": 1.5,
+              "durationSeconds": 3
+            },
+            {
+              "id": "scene1-shot2",
+              "assetId": "8eb91634-416d-4623-8d15-c585c99b1df8",
+              "crop": "detail",
+              "motion": "dolly_through",
+              "motionStrength": 1.6,
+              "durationSeconds": 3
+            }
+          ]
+        },
+        {
+          "id": "scene2",
+          "label": "Living Room",
+          "voiceover": "Step inside to a cozy living room perfect for family gatherings and movie nights.",
+          "caption": "Spacious family living area.",
+          "shots": [
+            {
+              "id": "scene2-shot1",
+              "assetId": "6cef39d6-efbe-42ec-b16e-bc8a8c10ae1c",
+              "crop": "full",
+              "motion": "push_in",
+              "motionStrength": 1.7,
+              "durationSeconds": 3
+            },
+            {
+              "id": "scene2-shot2",
+              "assetId": "8c3d7dff-0bc6-4a9e-a848-2aa8e4d9486a",
+              "crop": "left",
+              "motion": "dolly_through",
+              "motionStrength": 1.5,
+              "durationSeconds": 3
+            }
+          ]
+        },
+        {
+          "id": "scene3",
+          "label": "Kitchen",
+          "voiceover": "This modern kitchen boasts ample space for cooking together and making memories over meals.",
+          "caption": "Bright and functional kitchen area.",
+          "shots": [
+            {
+              "id": "scene3-shot1",
+              "assetId": "76740cb7-e76b-44b7-aa87-ce552d5500e9",
+              "crop": "full",
+              "motion": "push_in",
+              "motionStrength": 1.6,
+              "durationSeconds": 3
+            },
+            {
+              "id": "scene3-shot2",
+              "assetId": "4176ef56-3688-4e8a-81d9-7f5a8f46e9ed",
+              "crop": "detail",
+              "motion": "dolly_through",
+              "motionStrength": 1.5,
+              "durationSeconds": 3
+            }
+          ]
+        },
+        {
+          "id": "scene4",
+          "label": "Dining Space",
+          "voiceover": "Adjacent to the kitchen is a charming dining space, perfect for family dinners and celebrations.",
+          "caption": "Cozy dining area for family meals.",
+          "shots": [
+            {
+              "id": "scene4-shot1",
+              "assetId": "4176ef56-3688-4e8a-81d9-7f5a8f46e9ed",
+              "crop": "left",
+              "motion": "pull_back",
+              "motionStrength": 1.4,
+              "durationSeconds": 3
+            },
+            {
+              "id": "scene4-shot2",
+              "assetId": "76740cb7-e76b-44b7-aa87-ce552d5500e9",
+              "crop": "right",
+              "motion": "tilt_down",
+              "motionStrength": 1.5,
+              "durationSeconds": 3
+            }
+          ]
+        },
+        {
+          "id": "scene5",
+          "label": "Bedroom",
+          "voiceover": "Retreat to the serene primary bedroom, an inviting space designed for rest and relaxation.",
+          "caption": "Peaceful and cozy bedroom.",
+          "shots": [
+            {
+              "id": "scene5-shot1",
+              "assetId": "2e48097a-e8f9-4902-8351-2b0d8788eeeb",
+              "crop": "full",
+              "motion": "push_in",
+              "motionStrength": 1.6,
+              "durationSeconds": 3
+            },
+            {
+              "id": "scene5-shot2",
+              "assetId": "2e48097a-e8f9-4902-8351-2b0d8788eeeb",
+              "crop": "detail",
+              "motion": "dolly_through",
+              "motionStrength": 1.5,
+              "durationSeconds": 3
+            }
+          ]
+        },
+        {
+          "id": "scene6",
+          "label": "Laundry Closet",
+          "voiceover": "Conveniently tucked away, the laundry closet keeps everything organized and efficient.",
+          "caption": "Functional laundry space.",
+          "shots": [
+            {
+              "id": "scene6-shot1",
+              "assetId": "83d3c3d3-f681-4745-8b18-92e0fb15a138",
+              "crop": "full",
+              "motion": "push_in",
+              "motionStrength": 1.5,
+              "durationSeconds": 2.5
+            }
+          ]
+        },
+        {
+          "id": "scene7",
+          "label": "Community Features",
+          "voiceover": "Enjoy community amenities like a splash pad, perfect for family fun under the sun.",
+          "caption": "Fun splash pad for kids.",
+          "shots": [
+            {
+              "id": "scene7-shot1",
+              "assetId": "8eb91634-416d-4623-8d15-c585c99b1df8",
+              "crop": "full",
+              "motion": "pull_back",
+              "motionStrength": 1.5,
+              "durationSeconds": 3
+            },
+            {
+              "id": "scene7-shot2",
+              "assetId": "8eb91634-416d-4623-8d15-c585c99b1df8",
+              "crop": "detail",
+              "motion": "dolly_through",
+              "motionStrength": 1.6,
+              "durationSeconds": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ddc5d49b-2cec-41e9-809a-f6da3c7a74a8",
+      "name": "Variation 3",
+      "createdAt": "2026-05-28T14:22:46.776Z",
+      "targetSeconds": 30,
+      "hookLine": "Step into your family's new beginning!",
+      "voiceStyle": "warm female narrator, brisk pace",
+      "closingCta": "Schedule your visit today!",
+      "scenes": [
+        {
+          "id": "scene1",
+          "label": "Exterior View",
+          "voiceover": "Welcome to your future home, where memories are waiting to be made!",
+          "caption": "Beautiful blue apartment building",
+          "shots": [
+            {
+              "id": "scene1-shot1",
+              "assetId": "0ccb7a1f-ed9e-4031-bac6-877d76a25cdc",
+              "crop": "full",
+              "motion": "tilt_up",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "kenburnsClipFilename": "scene1-shot1.mp4"
+            },
+            {
+              "id": "scene1-shot2",
+              "assetId": "0ccb7a1f-ed9e-4031-bac6-877d76a25cdc",
+              "crop": "detail",
+              "motion": "pull_back",
+              "motionStrength": 1.3,
+              "durationSeconds": 3,
+              "kenburnsClipFilename": "scene1-shot2.mp4"
+            }
+          ],
+          "audioFilename": "scene1.mp3",
+          "audioDurationSeconds": 4.46
+        },
+        {
+          "id": "scene2",
+          "label": "Living Room",
+          "voiceover": "Let’s step inside the inviting living room, perfect for family gatherings and cozy evenings.",
+          "caption": "Spacious living room with comfortable seating",
+          "shots": [
+            {
+              "id": "scene2-shot1",
+              "assetId": "8c3d7dff-0bc6-4a9e-a848-2aa8e4d9486a",
+              "crop": "full",
+              "motion": "dolly_through",
+              "motionStrength": 1.6,
+              "durationSeconds": 3,
+              "kenburnsClipFilename": "scene2-shot1.mp4"
+            },
+            {
+              "id": "scene2-shot2",
+              "assetId": "6cef39d6-efbe-42ec-b16e-bc8a8c10ae1c",
+              "crop": "left",
+              "motion": "push_in",
+              "motionStrength": 1.4,
+              "durationSeconds": 3,
+              "kenburnsClipFilename": "scene2-shot2.mp4"
+            }
+          ],
+          "audioFilename": "scene2.mp3",
+          "audioDurationSeconds": 6.02
+        },
+        {
+          "id": "scene3",
+          "label": "Kitchen",
+          "voiceover": "The modern kitchen is ready for family meals and culinary adventures, featuring sleek appliances and ample space.",
+          "caption": "Bright and functional kitchen",
+          "shots": [
+            {
+              "id": "scene3-shot1",
+              "assetId": "76740cb7-e76b-44b7-aa87-ce552d5500e9",
+              "crop": "full",
+              "motion": "dolly_through",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "kenburnsClipFilename": "scene3-shot1.mp4"
+            },
+            {
+              "id": "scene3-shot2",
+              "assetId": "4176ef56-3688-4e8a-81d9-7f5a8f46e9ed",
+              "crop": "detail",
+              "motion": "push_in",
+              "motionStrength": 1.4,
+              "durationSeconds": 3,
+              "kenburnsClipFilename": "scene3-shot2.mp4"
+            }
+          ],
+          "audioFilename": "scene3.mp3",
+          "audioDurationSeconds": 7.78
+        },
+        {
+          "id": "scene4",
+          "label": "Bedroom",
+          "voiceover": "Retreat to the serene primary bedroom, your personal sanctuary to unwind at the end of the day.",
+          "caption": "Peaceful primary bedroom",
+          "shots": [
+            {
+              "id": "scene4-shot1",
+              "assetId": "2e48097a-e8f9-4902-8351-2b0d8788eeeb",
+              "crop": "full",
+              "motion": "dolly_through",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "kenburnsClipFilename": "scene4-shot1.mp4"
+            },
+            {
+              "id": "scene4-shot2",
+              "assetId": "2e48097a-e8f9-4902-8351-2b0d8788eeeb",
+              "crop": "detail",
+              "motion": "push_in",
+              "motionStrength": 1.4,
+              "durationSeconds": 3,
+              "kenburnsClipFilename": "scene4-shot2.mp4"
+            }
+          ],
+          "audioFilename": "scene4.mp3",
+          "audioDurationSeconds": 6.22
+        },
+        {
+          "id": "scene5",
+          "label": "Laundry Room",
+          "voiceover": "Convenience is key with a dedicated laundry area, making chores a breeze.",
+          "caption": "Practical laundry closet",
+          "shots": [
+            {
+              "id": "scene5-shot1",
+              "assetId": "83d3c3d3-f681-4745-8b18-92e0fb15a138",
+              "crop": "full",
+              "motion": "dolly_through",
+              "motionStrength": 1.3,
+              "durationSeconds": 2.5,
+              "kenburnsClipFilename": "scene5-shot1.mp4"
+            }
+          ],
+          "audioFilename": "scene5.mp3",
+          "audioDurationSeconds": 5.26
+        },
+        {
+          "id": "scene6",
+          "label": "Community Space",
+          "voiceover": "And don’t forget the vibrant community spaces, perfect for kids to play and families to connect.",
+          "caption": "Family-friendly community splash pad",
+          "shots": [
+            {
+              "id": "scene6-shot1",
+              "assetId": "8eb91634-416d-4623-8d15-c585c99b1df8",
+              "crop": "full",
+              "motion": "pull_back",
+              "motionStrength": 1.6,
+              "durationSeconds": 3,
+              "kenburnsClipFilename": "scene6-shot1.mp4"
+            }
+          ],
+          "audioFilename": "scene6.mp3",
+          "audioDurationSeconds": 5.95
+        }
+      ]
+    },
+    {
+      "id": "44ca5e78-d07e-49a9-be0a-5736a33c391d",
+      "name": "Variation 4",
+      "createdAt": "2026-05-28T14:24:47.390Z",
+      "targetSeconds": 30,
+      "hookLine": "Welcome to your family's next cherished space!",
+      "voiceStyle": "warm female narrator, brisk pace",
+      "closingCta": "Schedule your visit today!",
+      "scenes": [
+        {
+          "id": "scene1",
+          "label": "Exterior view of the building",
+          "voiceover": "Nestled in a vibrant community, this charming apartment complex is ready to welcome you and your loved ones home.",
+          "caption": "A welcoming apartment complex under a bright sky.",
+          "shots": [
+            {
+              "id": "scene1-shot1",
+              "assetId": "0ccb7a1f-ed9e-4031-bac6-877d76a25cdc",
+              "crop": "full",
+              "motion": "pull_back",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene1-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene1-shot2",
+              "assetId": "9ce7ed10-3d5a-4bf9-8cac-bbb3947ab341",
+              "crop": "full",
+              "motion": "pull_back",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene1-shot2-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene1.mp3",
+          "audioDurationSeconds": 7.13,
+          "captionWords": [
+            {
+              "word": "Nestled",
+              "start": 0.0875,
+              "end": 0.48750000000000004
+            },
+            {
+              "word": "in",
+              "start": 0.5,
+              "end": 0.625
+            },
+            {
+              "word": "a",
+              "start": 0.625,
+              "end": 0.675
+            },
+            {
+              "word": "vibrant",
+              "start": 0.6875,
+              "end": 1.2625
+            },
+            {
+              "word": "community",
+              "start": 1.2625,
+              "end": 1.8125
+            },
+            {
+              "word": "this",
+              "start": 2.1875,
+              "end": 2.35
+            },
+            {
+              "word": "charming",
+              "start": 2.3625,
+              "end": 2.8125
+            },
+            {
+              "word": "apartment",
+              "start": 2.8125,
+              "end": 3.2125
+            },
+            {
+              "word": "complex",
+              "start": 3.225,
+              "end": 3.8875
+            },
+            {
+              "word": "is",
+              "start": 4.1,
+              "end": 4.2124999999999995
+            },
+            {
+              "word": "ready",
+              "start": 4.225,
+              "end": 4.512499999999999
+            },
+            {
+              "word": "to",
+              "start": 4.5125,
+              "end": 4.6125
+            },
+            {
+              "word": "welcome",
+              "start": 4.6125,
+              "end": 5.1125
+            },
+            {
+              "word": "you",
+              "start": 5.1125,
+              "end": 5.5
+            },
+            {
+              "word": "and",
+              "start": 5.6125,
+              "end": 5.7375
+            },
+            {
+              "word": "your",
+              "start": 5.7375,
+              "end": 5.875
+            },
+            {
+              "word": "loved",
+              "start": 5.875,
+              "end": 6.2125
+            },
+            {
+              "word": "ones",
+              "start": 6.2125,
+              "end": 6.45
+            },
+            {
+              "word": "home",
+              "start": 6.45,
+              "end": 6.7625
+            }
+          ]
+        },
+        {
+          "id": "scene2",
+          "label": "Living room overview",
+          "voiceover": "Step inside to find a spacious living area, perfect for family gatherings and cozy movie nights.",
+          "caption": "Open living room design for family gatherings.",
+          "shots": [
+            {
+              "id": "scene2-shot1",
+              "assetId": "6cef39d6-efbe-42ec-b16e-bc8a8c10ae1c",
+              "crop": "full",
+              "motion": "dolly_through",
+              "motionStrength": 1.6,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene2-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene2-shot2",
+              "assetId": "8c3d7dff-0bc6-4a9e-a848-2aa8e4d9486a",
+              "crop": "detail",
+              "motion": "push_in",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene2-shot2-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene2.mp3",
+          "audioDurationSeconds": 6.53,
+          "captionWords": [
+            {
+              "word": "Step",
+              "start": 0.0875,
+              "end": 0.35
+            },
+            {
+              "word": "inside",
+              "start": 0.35,
+              "end": 0.7749999999999999
+            },
+            {
+              "word": "to",
+              "start": 0.775,
+              "end": 0.8250000000000001
+            },
+            {
+              "word": "find",
+              "start": 0.8375,
+              "end": 1.1
+            },
+            {
+              "word": "a",
+              "start": 1.1,
+              "end": 1.1375000000000002
+            },
+            {
+              "word": "spacious",
+              "start": 1.15,
+              "end": 1.775
+            },
+            {
+              "word": "living",
+              "start": 1.775,
+              "end": 2.15
+            },
+            {
+              "word": "area",
+              "start": 2.1625,
+              "end": 2.6375
+            },
+            {
+              "word": "perfect",
+              "start": 3.025,
+              "end": 3.4375
+            },
+            {
+              "word": "for",
+              "start": 3.4375,
+              "end": 3.55
+            },
+            {
+              "word": "family",
+              "start": 3.5625,
+              "end": 3.9875
+            },
+            {
+              "word": "gatherings",
+              "start": 3.9875,
+              "end": 4.675
+            },
+            {
+              "word": "and",
+              "start": 4.85,
+              "end": 4.975
+            },
+            {
+              "word": "cozy",
+              "start": 4.9875,
+              "end": 5.3999999999999995
+            },
+            {
+              "word": "movie",
+              "start": 5.4,
+              "end": 5.65
+            },
+            {
+              "word": "nights",
+              "start": 5.65,
+              "end": 6.1875
+            }
+          ]
+        },
+        {
+          "id": "scene3",
+          "label": "Kitchen highlights",
+          "voiceover": "The heart of this home, the kitchen boasts modern appliances and plenty of counter space for family meals.",
+          "caption": "Modern kitchen with ample counter space.",
+          "shots": [
+            {
+              "id": "scene3-shot1",
+              "assetId": "76740cb7-e76b-44b7-aa87-ce552d5500e9",
+              "crop": "full",
+              "motion": "dolly_through",
+              "motionStrength": 1.7,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene3-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene3-shot2",
+              "assetId": "4176ef56-3688-4e8a-81d9-7f5a8f46e9ed",
+              "crop": "left",
+              "motion": "push_in",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene3-shot2-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene3.mp3",
+          "audioDurationSeconds": 6.53,
+          "captionWords": [
+            {
+              "word": "The",
+              "start": 0.1125,
+              "end": 0.1625
+            },
+            {
+              "word": "heart",
+              "start": 0.175,
+              "end": 0.4125
+            },
+            {
+              "word": "of",
+              "start": 0.4125,
+              "end": 0.5
+            },
+            {
+              "word": "this",
+              "start": 0.5,
+              "end": 0.675
+            },
+            {
+              "word": "home",
+              "start": 0.6875,
+              "end": 1.0375
+            },
+            {
+              "word": "the",
+              "start": 1.3375,
+              "end": 1.4249999999999998
+            },
+            {
+              "word": "kitchen",
+              "start": 1.425,
+              "end": 1.8
+            },
+            {
+              "word": "boasts",
+              "start": 1.8125,
+              "end": 2.2
+            },
+            {
+              "word": "modern",
+              "start": 2.2125,
+              "end": 2.55
+            },
+            {
+              "word": "appliances",
+              "start": 2.55,
+              "end": 3.3
+            },
+            {
+              "word": "and",
+              "start": 3.5375,
+              "end": 3.6750000000000003
+            },
+            {
+              "word": "plenty",
+              "start": 3.675,
+              "end": 4.0375
+            },
+            {
+              "word": "of",
+              "start": 4.0375,
+              "end": 4.1125
+            },
+            {
+              "word": "counter",
+              "start": 4.1125,
+              "end": 4.4624999999999995
+            },
+            {
+              "word": "space",
+              "start": 4.475,
+              "end": 4.949999999999999
+            },
+            {
+              "word": "for",
+              "start": 5.0875,
+              "end": 5.2250000000000005
+            },
+            {
+              "word": "family",
+              "start": 5.2375,
+              "end": 5.6125
+            },
+            {
+              "word": "meals",
+              "start": 5.6125,
+              "end": 6.1499999999999995
+            }
+          ]
+        },
+        {
+          "id": "scene4",
+          "label": "Cozy dining area",
+          "voiceover": "Adjacent to the kitchen, the cozy dining area invites family dinners and heartfelt conversations.",
+          "caption": "A cozy space for family dinners.",
+          "shots": [
+            {
+              "id": "scene4-shot1",
+              "assetId": "4176ef56-3688-4e8a-81d9-7f5a8f46e9ed",
+              "crop": "right",
+              "motion": "dolly_through",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene4-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene4.mp3",
+          "audioDurationSeconds": 6.74,
+          "captionWords": [
+            {
+              "word": "Adjacent",
+              "start": 0.1,
+              "end": 0.6
+            },
+            {
+              "word": "to",
+              "start": 0.6,
+              "end": 0.6875
+            },
+            {
+              "word": "the",
+              "start": 0.6875,
+              "end": 0.7625
+            },
+            {
+              "word": "kitchen",
+              "start": 0.7625,
+              "end": 1.2125
+            },
+            {
+              "word": "the",
+              "start": 1.4875,
+              "end": 1.575
+            },
+            {
+              "word": "cozy",
+              "start": 1.575,
+              "end": 2
+            },
+            {
+              "word": "dining",
+              "start": 2,
+              "end": 2.4
+            },
+            {
+              "word": "area",
+              "start": 2.4125,
+              "end": 2.8875
+            },
+            {
+              "word": "invites",
+              "start": 2.95,
+              "end": 3.45
+            },
+            {
+              "word": "family",
+              "start": 3.4625,
+              "end": 3.9125
+            },
+            {
+              "word": "dinners",
+              "start": 3.925,
+              "end": 4.4125
+            },
+            {
+              "word": "and",
+              "start": 4.625,
+              "end": 4.8125
+            },
+            {
+              "word": "heartfelt",
+              "start": 4.8125,
+              "end": 5.4375
+            },
+            {
+              "word": "conversations",
+              "start": 5.4375,
+              "end": 6.3625
+            }
+          ]
+        },
+        {
+          "id": "scene5",
+          "label": "Primary bedroom",
+          "voiceover": "Retreat to the well-lit primary bedroom, your personal sanctuary after a long day, filled with comfort and warmth.",
+          "caption": "Bright and inviting primary bedroom.",
+          "shots": [
+            {
+              "id": "scene5-shot1",
+              "assetId": "2e48097a-e8f9-4902-8351-2b0d8788eeeb",
+              "crop": "full",
+              "motion": "push_in",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene5-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene5-shot2",
+              "assetId": "2e48097a-e8f9-4902-8351-2b0d8788eeeb",
+              "crop": "detail",
+              "motion": "tilt_up",
+              "motionStrength": 1.4,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene5-shot2-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene5.mp3",
+          "audioDurationSeconds": 8.04,
+          "captionWords": [
+            {
+              "word": "Retreat",
+              "start": 0.0875,
+              "end": 0.5
+            },
+            {
+              "word": "to",
+              "start": 0.5125,
+              "end": 0.6
+            },
+            {
+              "word": "the",
+              "start": 0.6,
+              "end": 0.725
+            },
+            {
+              "word": "well-lit",
+              "start": 0.7375,
+              "end": 1.4125
+            },
+            {
+              "word": "primary",
+              "start": 1.4125,
+              "end": 2
+            },
+            {
+              "word": "bedroom",
+              "start": 2,
+              "end": 2.5
+            },
+            {
+              "word": "your",
+              "start": 2.9125,
+              "end": 3.025
+            },
+            {
+              "word": "personal",
+              "start": 3.0375,
+              "end": 3.5375
+            },
+            {
+              "word": "sanctuary",
+              "start": 3.5375,
+              "end": 4.225
+            },
+            {
+              "word": "after",
+              "start": 4.225,
+              "end": 4.5249999999999995
+            },
+            {
+              "word": "a",
+              "start": 4.525,
+              "end": 4.5625
+            },
+            {
+              "word": "long",
+              "start": 4.5625,
+              "end": 4.9375
+            },
+            {
+              "word": "day",
+              "start": 4.9375,
+              "end": 5.375
+            },
+            {
+              "word": "filled",
+              "start": 5.8125,
+              "end": 6.2
+            },
+            {
+              "word": "with",
+              "start": 6.2125,
+              "end": 6.375
+            },
+            {
+              "word": "comfort",
+              "start": 6.375,
+              "end": 6.95
+            },
+            {
+              "word": "and",
+              "start": 7.0375,
+              "end": 7.1625
+            },
+            {
+              "word": "warmth",
+              "start": 7.175,
+              "end": 7.675
+            }
+          ]
+        },
+        {
+          "id": "scene6",
+          "label": "Laundry closet",
+          "voiceover": "And for added convenience, a dedicated laundry closet keeps chores organized and out of sight.",
+          "caption": "Neat and tidy laundry closet.",
+          "shots": [
+            {
+              "id": "scene6-shot1",
+              "assetId": "83d3c3d3-f681-4745-8b18-92e0fb15a138",
+              "crop": "full",
+              "motion": "push_in",
+              "motionStrength": 1.4,
+              "durationSeconds": 2.5,
+              "aiClipFilename": "scene6-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene6.mp3",
+          "audioDurationSeconds": 5.76,
+          "captionWords": [
+            {
+              "word": "And",
+              "start": 0.1,
+              "end": 0.225
+            },
+            {
+              "word": "for",
+              "start": 0.2375,
+              "end": 0.38749999999999996
+            },
+            {
+              "word": "added",
+              "start": 0.3875,
+              "end": 0.6625000000000001
+            },
+            {
+              "word": "convenience",
+              "start": 0.6625,
+              "end": 1.3624999999999998
+            },
+            {
+              "word": "a",
+              "start": 1.6,
+              "end": 1.6875
+            },
+            {
+              "word": "dedicated",
+              "start": 1.6875,
+              "end": 2.2
+            },
+            {
+              "word": "laundry",
+              "start": 2.2,
+              "end": 2.5500000000000003
+            },
+            {
+              "word": "closet",
+              "start": 2.55,
+              "end": 3.0124999999999997
+            },
+            {
+              "word": "keeps",
+              "start": 3.2125,
+              "end": 3.55
+            },
+            {
+              "word": "chores",
+              "start": 3.55,
+              "end": 4
+            },
+            {
+              "word": "organized",
+              "start": 4.0125,
+              "end": 4.675
+            },
+            {
+              "word": "and",
+              "start": 4.6875,
+              "end": 4.7875
+            },
+            {
+              "word": "out",
+              "start": 4.7875,
+              "end": 4.875
+            },
+            {
+              "word": "of",
+              "start": 4.875,
+              "end": 4.9375
+            },
+            {
+              "word": "sight",
+              "start": 4.9375,
+              "end": 5.3875
+            }
+          ]
+        },
+        {
+          "id": "scene7",
+          "label": "Wrap up with a view",
+          "voiceover": "This is more than just a space; it’s where memories will be made. Are you ready to make it yours?",
+          "caption": "A new chapter starts here.",
+          "shots": [
+            {
+              "id": "scene7-shot1",
+              "assetId": "9ce7ed10-3d5a-4bf9-8cac-bbb3947ab341",
+              "crop": "full",
+              "motion": "pull_back",
+              "motionStrength": 1.6,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene7-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene7.mp3",
+          "audioDurationSeconds": 5.74,
+          "captionWords": [
+            {
+              "word": "This",
+              "start": 0.1,
+              "end": 0.325
+            },
+            {
+              "word": "is",
+              "start": 0.325,
+              "end": 0.45
+            },
+            {
+              "word": "more",
+              "start": 0.4625,
+              "end": 0.825
+            },
+            {
+              "word": "than",
+              "start": 0.825,
+              "end": 0.95
+            },
+            {
+              "word": "just",
+              "start": 0.95,
+              "end": 1.1875
+            },
+            {
+              "word": "a",
+              "start": 1.1875,
+              "end": 1.225
+            },
+            {
+              "word": "space",
+              "start": 1.225,
+              "end": 1.925
+            },
+            {
+              "word": "it’s",
+              "start": 2.3375,
+              "end": 2.425
+            },
+            {
+              "word": "where",
+              "start": 2.425,
+              "end": 2.5374999999999996
+            },
+            {
+              "word": "memories",
+              "start": 2.55,
+              "end": 3.125
+            },
+            {
+              "word": "will",
+              "start": 3.125,
+              "end": 3.2
+            },
+            {
+              "word": "be",
+              "start": 3.2125,
+              "end": 3.3125
+            },
+            {
+              "word": "made",
+              "start": 3.3125,
+              "end": 3.725
+            },
+            {
+              "word": "Are",
+              "start": 4.125,
+              "end": 4.2
+            },
+            {
+              "word": "you",
+              "start": 4.2,
+              "end": 4.3125
+            },
+            {
+              "word": "ready",
+              "start": 4.3125,
+              "end": 4.4875
+            },
+            {
+              "word": "to",
+              "start": 4.5,
+              "end": 4.575
+            },
+            {
+              "word": "make",
+              "start": 4.575,
+              "end": 4.8
+            },
+            {
+              "word": "it",
+              "start": 4.8,
+              "end": 4.8625
+            },
+            {
+              "word": "yours",
+              "start": 4.8625,
+              "end": 5.3875
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0511af34-0528-4fd8-ae1b-3694146cd22d",
+      "name": "Variation 5",
+      "createdAt": "2026-05-28T17:05:53.665Z",
+      "targetSeconds": 30,
+      "hookLine": "Imagine your family growing here!",
+      "voiceStyle": "warm female narrator, brisk pace",
+      "closingCta": "Schedule your visit today!",
+      "scenes": [
+        {
+          "id": "scene1",
+          "label": "Exterior View",
+          "voiceover": "Welcome to your future home, where countless memories await your family.",
+          "caption": "A lovely apartment building under a sunny sky.",
+          "shots": [
+            {
+              "id": "scene1-shot1",
+              "assetId": "0ccb7a1f-ed9e-4031-bac6-877d76a25cdc",
+              "crop": "full",
+              "motion": "tilt_down",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene1-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene1-shot2",
+              "assetId": "9ce7ed10-3d5a-4bf9-8cac-bbb3947ab341",
+              "crop": "detail",
+              "motion": "pull_back",
+              "motionStrength": 1.6,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene1-shot2-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene1-shot3",
+              "assetId": "8c3d7dff-0bc6-4a9e-a848-2aa8e4d9486a",
+              "crop": "left",
+              "motion": "slow_pan_right",
+              "motionStrength": 1.4,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene1-shot3-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene1.mp3",
+          "audioDurationSeconds": 5.06,
+          "captionWords": [
+            {
+              "word": "Welcome",
+              "start": 0.1125,
+              "end": 0.5875
+            },
+            {
+              "word": "to",
+              "start": 0.5875,
+              "end": 0.675
+            },
+            {
+              "word": "your",
+              "start": 0.6875,
+              "end": 0.825
+            },
+            {
+              "word": "future",
+              "start": 0.8375,
+              "end": 1.25
+            },
+            {
+              "word": "home",
+              "start": 1.25,
+              "end": 1.6125
+            },
+            {
+              "word": "where",
+              "start": 2.075,
+              "end": 2.225
+            },
+            {
+              "word": "countless",
+              "start": 2.2375,
+              "end": 2.775
+            },
+            {
+              "word": "memories",
+              "start": 2.7875,
+              "end": 3.425
+            },
+            {
+              "word": "await",
+              "start": 3.4875,
+              "end": 3.9875
+            },
+            {
+              "word": "your",
+              "start": 3.9875,
+              "end": 4.125
+            },
+            {
+              "word": "family",
+              "start": 4.125,
+              "end": 4.7
+            }
+          ]
+        },
+        {
+          "id": "scene2",
+          "label": "Living Room",
+          "voiceover": "Step inside to your spacious living room, perfect for family gatherings.",
+          "caption": "Bright and inviting open-concept living room.",
+          "shots": [
+            {
+              "id": "scene2-shot1",
+              "assetId": "6cef39d6-efbe-42ec-b16e-bc8a8c10ae1c",
+              "crop": "full",
+              "motion": "dolly_through",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene2-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene2-shot2",
+              "assetId": "f0aded4a-fe15-4d9c-8355-5309cd636904",
+              "crop": "detail",
+              "motion": "slow_pan_left",
+              "motionStrength": 1.4,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene2-shot2-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene2.mp3",
+          "audioDurationSeconds": 4.75,
+          "captionWords": [
+            {
+              "word": "Step",
+              "start": 0.1,
+              "end": 0.38749999999999996
+            },
+            {
+              "word": "inside",
+              "start": 0.3875,
+              "end": 0.9125000000000001
+            },
+            {
+              "word": "to",
+              "start": 0.9125,
+              "end": 1.0125
+            },
+            {
+              "word": "your",
+              "start": 1.0125,
+              "end": 1.1624999999999999
+            },
+            {
+              "word": "spacious",
+              "start": 1.1625,
+              "end": 1.7875
+            },
+            {
+              "word": "living",
+              "start": 1.7875,
+              "end": 2.1375
+            },
+            {
+              "word": "room",
+              "start": 2.1375,
+              "end": 2.375
+            },
+            {
+              "word": "perfect",
+              "start": 2.7625,
+              "end": 3.1625
+            },
+            {
+              "word": "for",
+              "start": 3.175,
+              "end": 3.2874999999999996
+            },
+            {
+              "word": "family",
+              "start": 3.2875,
+              "end": 3.6875
+            },
+            {
+              "word": "gatherings",
+              "start": 3.7,
+              "end": 4.375
+            }
+          ]
+        },
+        {
+          "id": "scene3",
+          "label": "Kitchen",
+          "voiceover": "Your modern kitchen is ready for all those family meals and baking adventures.",
+          "caption": "A clean, modern kitchen with stainless steel appliances.",
+          "shots": [
+            {
+              "id": "scene3-shot1",
+              "assetId": "4176ef56-3688-4e8a-81d9-7f5a8f46e9ed",
+              "crop": "full",
+              "motion": "dolly_through",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene3-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene3-shot2",
+              "assetId": "76740cb7-e76b-44b7-aa87-ce552d5500e9",
+              "crop": "left",
+              "motion": "tilt_up",
+              "motionStrength": 1.4,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene3-shot2-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene3-shot3",
+              "assetId": "cfa15e1c-d0b5-4471-9f45-4a07c7169d36",
+              "crop": "detail",
+              "motion": "push_in",
+              "motionStrength": 1.6,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene3-shot3-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene3.mp3",
+          "audioDurationSeconds": 4.99,
+          "captionWords": [
+            {
+              "word": "Your",
+              "start": 0.1,
+              "end": 0.225
+            },
+            {
+              "word": "modern",
+              "start": 0.2375,
+              "end": 0.575
+            },
+            {
+              "word": "kitchen",
+              "start": 0.575,
+              "end": 0.9874999999999999
+            },
+            {
+              "word": "is",
+              "start": 1,
+              "end": 1.1375
+            },
+            {
+              "word": "ready",
+              "start": 1.15,
+              "end": 1.4375
+            },
+            {
+              "word": "for",
+              "start": 1.45,
+              "end": 1.7125
+            },
+            {
+              "word": "all",
+              "start": 1.8125,
+              "end": 2.0625
+            },
+            {
+              "word": "those",
+              "start": 2.0625,
+              "end": 2.325
+            },
+            {
+              "word": "family",
+              "start": 2.3375,
+              "end": 2.7875
+            },
+            {
+              "word": "meals",
+              "start": 2.7875,
+              "end": 3.325
+            },
+            {
+              "word": "and",
+              "start": 3.425,
+              "end": 3.5875
+            },
+            {
+              "word": "baking",
+              "start": 3.6,
+              "end": 3.9875000000000003
+            },
+            {
+              "word": "adventures",
+              "start": 4,
+              "end": 4.6375
+            }
+          ]
+        },
+        {
+          "id": "scene4",
+          "label": "Bedroom",
+          "voiceover": "Retreat to your cozy bedroom, designed for restful nights.",
+          "caption": "A serene bedroom with plenty of natural light.",
+          "shots": [
+            {
+              "id": "scene4-shot1",
+              "assetId": "2e48097a-e8f9-4902-8351-2b0d8788eeeb",
+              "crop": "full",
+              "motion": "dolly_through",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene4-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene4-shot2",
+              "assetId": "efd11047-14ba-4d92-b410-7d2e35df9029",
+              "crop": "left",
+              "motion": "pull_back",
+              "motionStrength": 1.4,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene4-shot2-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene4-shot3",
+              "assetId": "2e48097a-e8f9-4902-8351-2b0d8788eeeb",
+              "crop": "detail",
+              "motion": "slow_pan_right",
+              "motionStrength": 1.6,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene4-shot3-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene4.mp3",
+          "audioDurationSeconds": 4.15,
+          "captionWords": [
+            {
+              "word": "Retreat",
+              "start": 0.075,
+              "end": 0.525
+            },
+            {
+              "word": "to",
+              "start": 0.5375,
+              "end": 0.65
+            },
+            {
+              "word": "your",
+              "start": 0.65,
+              "end": 0.8125
+            },
+            {
+              "word": "cozy",
+              "start": 0.825,
+              "end": 1.275
+            },
+            {
+              "word": "bedroom",
+              "start": 1.2875,
+              "end": 1.7750000000000001
+            },
+            {
+              "word": "designed",
+              "start": 2.125,
+              "end": 2.6125
+            },
+            {
+              "word": "for",
+              "start": 2.6125,
+              "end": 2.8125
+            },
+            {
+              "word": "restful",
+              "start": 2.8125,
+              "end": 3.25
+            },
+            {
+              "word": "nights",
+              "start": 3.25,
+              "end": 3.7875
+            }
+          ]
+        },
+        {
+          "id": "scene5",
+          "label": "Laundry Closet",
+          "voiceover": "Convenience is key, and this laundry closet makes chores a breeze.",
+          "caption": "Compact laundry closet with modern washer and dryer.",
+          "shots": [
+            {
+              "id": "scene5-shot1",
+              "assetId": "83d3c3d3-f681-4745-8b18-92e0fb15a138",
+              "crop": "full",
+              "motion": "dolly_through",
+              "motionStrength": 1.4,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene5-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene5.mp3",
+          "audioDurationSeconds": 5.18,
+          "captionWords": [
+            {
+              "word": "Convenience",
+              "start": 0.0875,
+              "end": 0.85
+            },
+            {
+              "word": "is",
+              "start": 0.975,
+              "end": 1.1375
+            },
+            {
+              "word": "key",
+              "start": 1.1375,
+              "end": 1.7374999999999998
+            },
+            {
+              "word": "and",
+              "start": 2.2,
+              "end": 2.3000000000000003
+            },
+            {
+              "word": "this",
+              "start": 2.3125,
+              "end": 2.4875
+            },
+            {
+              "word": "laundry",
+              "start": 2.5,
+              "end": 2.9125
+            },
+            {
+              "word": "closet",
+              "start": 2.925,
+              "end": 3.4
+            },
+            {
+              "word": "makes",
+              "start": 3.4125,
+              "end": 3.6750000000000003
+            },
+            {
+              "word": "chores",
+              "start": 3.6875,
+              "end": 4.0375
+            },
+            {
+              "word": "a",
+              "start": 4.0375,
+              "end": 4.0874999999999995
+            },
+            {
+              "word": "breeze",
+              "start": 4.1,
+              "end": 4.8
+            }
+          ]
+        },
+        {
+          "id": "scene6",
+          "label": "Community Spaces",
+          "voiceover": "Enjoy the vibrant community spaces, perfect for family fun and gatherings.",
+          "caption": "Colorful splash pad for kids to enjoy.",
+          "shots": [
+            {
+              "id": "scene6-shot1",
+              "assetId": "8eb91634-416d-4623-8d15-c585c99b1df8",
+              "crop": "full",
+              "motion": "tilt_down",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene6-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene6-shot2",
+              "assetId": "de3212d2-8788-4be5-834f-268e2ee4c0a6",
+              "crop": "left",
+              "motion": "slow_pan_right",
+              "motionStrength": 1.4,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene6-shot2-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene6.mp3",
+          "audioDurationSeconds": 5.35,
+          "captionWords": [
+            {
+              "word": "Enjoy",
+              "start": 0.0875,
+              "end": 0.4625
+            },
+            {
+              "word": "the",
+              "start": 0.4625,
+              "end": 0.5625
+            },
+            {
+              "word": "vibrant",
+              "start": 0.575,
+              "end": 1.1124999999999998
+            },
+            {
+              "word": "community",
+              "start": 1.1125,
+              "end": 1.55
+            },
+            {
+              "word": "spaces",
+              "start": 1.55,
+              "end": 2.225
+            },
+            {
+              "word": "perfect",
+              "start": 2.4375,
+              "end": 2.85
+            },
+            {
+              "word": "for",
+              "start": 2.8625,
+              "end": 3.0124999999999997
+            },
+            {
+              "word": "family",
+              "start": 3.0125,
+              "end": 3.4625000000000004
+            },
+            {
+              "word": "fun",
+              "start": 3.4625,
+              "end": 3.9375
+            },
+            {
+              "word": "and",
+              "start": 4.1,
+              "end": 4.2124999999999995
+            },
+            {
+              "word": "gatherings",
+              "start": 4.2125,
+              "end": 4.987500000000001
+            }
+          ]
+        },
+        {
+          "id": "scene7",
+          "label": "Final Thoughts",
+          "voiceover": "This is more than just a house; it's where your family's story begins.",
+          "caption": "Your new family home awaits you.",
+          "shots": [
+            {
+              "id": "scene7-shot1",
+              "assetId": "0ccb7a1f-ed9e-4031-bac6-877d76a25cdc",
+              "crop": "full",
+              "motion": "pull_back",
+              "motionStrength": 1.4,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene7-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene7.mp3",
+          "audioDurationSeconds": 4.3,
+          "captionWords": [
+            {
+              "word": "This",
+              "start": 0.1,
+              "end": 0.2875
+            },
+            {
+              "word": "is",
+              "start": 0.2875,
+              "end": 0.38749999999999996
+            },
+            {
+              "word": "more",
+              "start": 0.4,
+              "end": 0.675
+            },
+            {
+              "word": "than",
+              "start": 0.675,
+              "end": 0.8125
+            },
+            {
+              "word": "just",
+              "start": 0.825,
+              "end": 1.1124999999999998
+            },
+            {
+              "word": "a",
+              "start": 1.125,
+              "end": 1.1625
+            },
+            {
+              "word": "house",
+              "start": 1.1625,
+              "end": 1.7625000000000002
+            },
+            {
+              "word": "it's",
+              "start": 2.1625,
+              "end": 2.2625
+            },
+            {
+              "word": "where",
+              "start": 2.275,
+              "end": 2.3625
+            },
+            {
+              "word": "your",
+              "start": 2.3625,
+              "end": 2.4499999999999997
+            },
+            {
+              "word": "family's",
+              "start": 2.45,
+              "end": 2.95
+            },
+            {
+              "word": "story",
+              "start": 2.95,
+              "end": 3.2750000000000004
+            },
+            {
+              "word": "begins",
+              "start": 3.275,
+              "end": 3.925
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "df985a2d-2be2-4b5c-a8e8-6da5b9c207f1",
+      "name": "Variation 6",
+      "createdAt": "2026-05-28T17:18:11.826Z",
+      "targetSeconds": 30,
+      "hookLine": "Every family deserves a place to call home.",
+      "voiceStyle": "warm female narrator, brisk pace",
+      "closingCta": "Schedule your visit now!",
+      "scenes": [
+        {
+          "id": "scene1",
+          "label": "Exterior View",
+          "voiceover": "Welcome to your family's new haven, right here!",
+          "caption": "A welcoming apartment complex entrance.",
+          "shots": [
+            {
+              "id": "scene1-shot1",
+              "assetId": "0ccb7a1f-ed9e-4031-bac6-877d76a25cdc",
+              "crop": "full",
+              "motion": "tilt_down",
+              "motionStrength": 1.4,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene1-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene1-shot2",
+              "assetId": "8eb91634-416d-4623-8d15-c585c99b1df8",
+              "crop": "center",
+              "motion": "slow_pan_left",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene1-shot2-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene1-shot3",
+              "assetId": "9ce7ed10-3d5a-4bf9-8cac-bbb3947ab341",
+              "crop": "right",
+              "motion": "dolly_through",
+              "motionStrength": 1.6,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene1-shot3-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene1.mp3",
+          "audioDurationSeconds": 3.43,
+          "captionWords": [
+            {
+              "word": "Welcome",
+              "start": 0.1125,
+              "end": 0.46249999999999997
+            },
+            {
+              "word": "to",
+              "start": 0.475,
+              "end": 0.5625
+            },
+            {
+              "word": "your",
+              "start": 0.5625,
+              "end": 0.675
+            },
+            {
+              "word": "family's",
+              "start": 0.675,
+              "end": 1.2125
+            },
+            {
+              "word": "new",
+              "start": 1.225,
+              "end": 1.5375
+            },
+            {
+              "word": "haven",
+              "start": 1.55,
+              "end": 2.0125
+            },
+            {
+              "word": "right",
+              "start": 2.525,
+              "end": 2.7125
+            },
+            {
+              "word": "here",
+              "start": 2.7125,
+              "end": 3.0625
+            }
+          ]
+        },
+        {
+          "id": "scene2",
+          "label": "Living Room",
+          "voiceover": "Step inside to a cozy living space for family gatherings.",
+          "caption": "Bright and inviting living room area.",
+          "shots": [
+            {
+              "id": "scene2-shot1",
+              "assetId": "6cef39d6-efbe-42ec-b16e-bc8a8c10ae1c",
+              "crop": "full",
+              "motion": "push_in",
+              "motionStrength": 1.6,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene2-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene2-shot2",
+              "assetId": "8c3d7dff-0bc6-4a9e-a848-2aa8e4d9486a",
+              "crop": "left",
+              "motion": "slow_pan_right",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene2-shot2-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene2-shot3",
+              "assetId": "f0aded4a-fe15-4d9c-8355-5309cd636904",
+              "crop": "detail",
+              "motion": "dolly_through",
+              "motionStrength": 1.8,
+              "durationSeconds": 2.5,
+              "aiClipFilename": "scene2-shot3-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene2.mp3",
+          "audioDurationSeconds": 4.08,
+          "captionWords": [
+            {
+              "word": "Step",
+              "start": 0.1,
+              "end": 0.35
+            },
+            {
+              "word": "inside",
+              "start": 0.35,
+              "end": 0.8125
+            },
+            {
+              "word": "to",
+              "start": 0.8125,
+              "end": 0.9
+            },
+            {
+              "word": "a",
+              "start": 0.9,
+              "end": 0.9875
+            },
+            {
+              "word": "cozy",
+              "start": 0.9875,
+              "end": 1.4375
+            },
+            {
+              "word": "living",
+              "start": 1.4375,
+              "end": 1.7125
+            },
+            {
+              "word": "space",
+              "start": 1.7125,
+              "end": 2.275
+            },
+            {
+              "word": "for",
+              "start": 2.4125,
+              "end": 2.5875
+            },
+            {
+              "word": "family",
+              "start": 2.5875,
+              "end": 3.0124999999999997
+            },
+            {
+              "word": "gatherings",
+              "start": 3.0125,
+              "end": 3.7
+            }
+          ]
+        },
+        {
+          "id": "scene3",
+          "label": "Kitchen",
+          "voiceover": "Imagine cooking together in this bright kitchen.",
+          "caption": "Modern kitchen with ample space.",
+          "shots": [
+            {
+              "id": "scene3-shot1",
+              "assetId": "76740cb7-e76b-44b7-aa87-ce552d5500e9",
+              "crop": "full",
+              "motion": "pull_back",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene3-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene3-shot2",
+              "assetId": "4176ef56-3688-4e8a-81d9-7f5a8f46e9ed",
+              "crop": "center",
+              "motion": "push_in",
+              "motionStrength": 1.6,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene3-shot2-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene3-shot3",
+              "assetId": "cfa15e1c-d0b5-4471-9f45-4a07c7169d36",
+              "crop": "right",
+              "motion": "slow_pan_left",
+              "motionStrength": 1.4,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene3-shot3-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene3.mp3",
+          "audioDurationSeconds": 3.19,
+          "captionWords": [
+            {
+              "word": "Imagine",
+              "start": 0.0875,
+              "end": 0.5875
+            },
+            {
+              "word": "cooking",
+              "start": 0.5875,
+              "end": 0.9125000000000001
+            },
+            {
+              "word": "together",
+              "start": 0.9125,
+              "end": 1.4249999999999998
+            },
+            {
+              "word": "in",
+              "start": 1.5875,
+              "end": 1.7249999999999999
+            },
+            {
+              "word": "this",
+              "start": 1.725,
+              "end": 1.9625000000000001
+            },
+            {
+              "word": "bright",
+              "start": 1.975,
+              "end": 2.35
+            },
+            {
+              "word": "kitchen",
+              "start": 2.3625,
+              "end": 2.8249999999999997
+            }
+          ]
+        },
+        {
+          "id": "scene4",
+          "label": "Bedroom",
+          "voiceover": "The bedrooms are perfect for restful nights.",
+          "caption": "Serene and cozy bedroom space.",
+          "shots": [
+            {
+              "id": "scene4-shot1",
+              "assetId": "2e48097a-e8f9-4902-8351-2b0d8788eeeb",
+              "crop": "full",
+              "motion": "dolly_through",
+              "motionStrength": 1.6,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene4-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene4-shot2",
+              "assetId": "efd11047-14ba-4d92-b410-7d2e35df9029",
+              "crop": "left",
+              "motion": "tilt_up",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene4-shot2-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene4-shot3",
+              "assetId": "8eb91634-416d-4623-8d15-c585c99b1df8",
+              "crop": "detail",
+              "motion": "slow_pan_right",
+              "motionStrength": 1.4,
+              "durationSeconds": 2.5,
+              "aiClipFilename": "scene4-shot3-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene4.mp3",
+          "audioDurationSeconds": 2.9,
+          "captionWords": [
+            {
+              "word": "The",
+              "start": 0.1,
+              "end": 0.1875
+            },
+            {
+              "word": "bedrooms",
+              "start": 0.1875,
+              "end": 0.575
+            },
+            {
+              "word": "are",
+              "start": 0.575,
+              "end": 0.6625
+            },
+            {
+              "word": "perfect",
+              "start": 0.6625,
+              "end": 1.2374999999999998
+            },
+            {
+              "word": "for",
+              "start": 1.3875,
+              "end": 1.65
+            },
+            {
+              "word": "restful",
+              "start": 1.6625,
+              "end": 2.0375
+            },
+            {
+              "word": "nights",
+              "start": 2.0375,
+              "end": 2.55
+            }
+          ]
+        },
+        {
+          "id": "scene5",
+          "label": "Laundry Closet",
+          "voiceover": "Convenience is key with this handy laundry space.",
+          "caption": "Compact laundry closet for easy chores.",
+          "shots": [
+            {
+              "id": "scene5-shot1",
+              "assetId": "83d3c3d3-f681-4745-8b18-92e0fb15a138",
+              "crop": "full",
+              "motion": "push_in",
+              "motionStrength": 1.5,
+              "durationSeconds": 2.5,
+              "aiClipFilename": "scene5-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene5.mp3",
+          "audioDurationSeconds": 3.77,
+          "captionWords": [
+            {
+              "word": "Convenience",
+              "start": 0.1,
+              "end": 0.7125
+            },
+            {
+              "word": "is",
+              "start": 0.8125,
+              "end": 0.95
+            },
+            {
+              "word": "key",
+              "start": 0.9625,
+              "end": 1.4875
+            },
+            {
+              "word": "with",
+              "start": 1.6125,
+              "end": 1.7875
+            },
+            {
+              "word": "this",
+              "start": 1.7875,
+              "end": 1.9625000000000001
+            },
+            {
+              "word": "handy",
+              "start": 1.9625,
+              "end": 2.3249999999999997
+            },
+            {
+              "word": "laundry",
+              "start": 2.325,
+              "end": 2.725
+            },
+            {
+              "word": "space",
+              "start": 2.725,
+              "end": 3.4000000000000004
+            }
+          ]
+        },
+        {
+          "id": "scene6",
+          "label": "Exterior Community Space",
+          "voiceover": "And enjoy outdoor fun with the kids in the community area.",
+          "caption": "Family-friendly outdoor splash pad.",
+          "shots": [
+            {
+              "id": "scene6-shot1",
+              "assetId": "8eb91634-416d-4623-8d15-c585c99b1df8",
+              "crop": "full",
+              "motion": "tilt_down",
+              "motionStrength": 1.4,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene6-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene6-shot2",
+              "assetId": "de3212d2-8788-4be5-834f-268e2ee4c0a6",
+              "crop": "center",
+              "motion": "dolly_through",
+              "motionStrength": 1.6,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene6-shot2-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene6-shot3",
+              "assetId": "8c3d7dff-0bc6-4a9e-a848-2aa8e4d9486a",
+              "crop": "left",
+              "motion": "slow_pan_right",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene6-shot3-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene6.mp3",
+          "audioDurationSeconds": 3.79,
+          "captionWords": [
+            {
+              "word": "And",
+              "start": 0.1,
+              "end": 0.2
+            },
+            {
+              "word": "enjoy",
+              "start": 0.2,
+              "end": 0.5875
+            },
+            {
+              "word": "outdoor",
+              "start": 0.6,
+              "end": 1.0375
+            },
+            {
+              "word": "fun",
+              "start": 1.0375,
+              "end": 1.4000000000000001
+            },
+            {
+              "word": "with",
+              "start": 1.625,
+              "end": 1.75
+            },
+            {
+              "word": "the",
+              "start": 1.75,
+              "end": 1.8375
+            },
+            {
+              "word": "kids",
+              "start": 1.85,
+              "end": 2.2875
+            },
+            {
+              "word": "in",
+              "start": 2.35,
+              "end": 2.4375
+            },
+            {
+              "word": "the",
+              "start": 2.4375,
+              "end": 2.5125
+            },
+            {
+              "word": "community",
+              "start": 2.5125,
+              "end": 2.9625000000000004
+            },
+            {
+              "word": "area",
+              "start": 2.975,
+              "end": 3.4250000000000003
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ee1d5026-1c94-4b6f-87ed-08b8b60c09f8",
+      "name": "Variation 7",
+      "createdAt": "2026-05-28T20:08:24.411Z",
+      "targetSeconds": 30,
+      "hookLine": "Your family's next chapter starts here!",
+      "voiceStyle": "warm female narrator, brisk pace",
+      "closingCta": "Schedule your visit now!",
+      "scenes": [
+        {
+          "id": "scene1",
+          "label": "Exterior View",
+          "voiceover": "Welcome to this charming family community!",
+          "caption": "A welcoming apartment complex suited for families.",
+          "shots": [
+            {
+              "id": "scene1-shot1",
+              "assetId": "0ccb7a1f-ed9e-4031-bac6-877d76a25cdc",
+              "crop": "full",
+              "motion": "pull_back",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene1-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene1-shot2",
+              "assetId": "8c3d7dff-0bc6-4a9e-a848-2aa8e4d9486a",
+              "crop": "center",
+              "motion": "slow_pan_left",
+              "motionStrength": 1.4,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene1-shot2-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene1-shot3",
+              "assetId": "9ce7ed10-3d5a-4bf9-8cac-bbb3947ab341",
+              "crop": "left",
+              "motion": "dolly_through",
+              "motionStrength": 1.6,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene1-shot3-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ]
+        },
+        {
+          "id": "scene2",
+          "label": "Living Room",
+          "voiceover": "Step inside to a cozy living room perfect for family gatherings.",
+          "caption": "Spacious living area for quality family time.",
+          "shots": [
+            {
+              "id": "scene2-shot1",
+              "assetId": "6cef39d6-efbe-42ec-b16e-bc8a8c10ae1c",
+              "crop": "full",
+              "motion": "push_in",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene2-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene2-shot2",
+              "assetId": "8c3d7dff-0bc6-4a9e-a848-2aa8e4d9486a",
+              "crop": "right",
+              "motion": "tilt_down",
+              "motionStrength": 1.4,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene2-shot2-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene2-shot3",
+              "assetId": "f0aded4a-fe15-4d9c-8355-5309cd636904",
+              "crop": "detail",
+              "motion": "slow_pan_right",
+              "motionStrength": 1.3,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene2-shot3-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ]
+        },
+        {
+          "id": "scene3",
+          "label": "Kitchen",
+          "voiceover": "The modern kitchen is ready for family meals and fun.",
+          "caption": "Bright kitchen with stainless steel appliances.",
+          "shots": [
+            {
+              "id": "scene3-shot1",
+              "assetId": "4176ef56-3688-4e8a-81d9-7f5a8f46e9ed",
+              "crop": "full",
+              "motion": "dolly_through",
+              "motionStrength": 1.6,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene3-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene3-shot2",
+              "assetId": "cfa15e1c-d0b5-4471-9f45-4a07c7169d36",
+              "crop": "left",
+              "motion": "push_in",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene3-shot2-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene3-shot3",
+              "assetId": "76740cb7-e76b-44b7-aa87-ce552d5500e9",
+              "crop": "center",
+              "motion": "slow_pan_left",
+              "motionStrength": 1.4,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene3-shot3-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ]
+        },
+        {
+          "id": "scene4",
+          "label": "Bedroom",
+          "voiceover": "Rest easy in this bright and inviting bedroom.",
+          "caption": "Comfortable bedroom designed for relaxation.",
+          "shots": [
+            {
+              "id": "scene4-shot1",
+              "assetId": "2e48097a-e8f9-4902-8351-2b0d8788eeeb",
+              "crop": "full",
+              "motion": "pull_back",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "clipError": "fetch failed",
+              "clipErrorRenderer": "ai"
+            },
+            {
+              "id": "scene4-shot2",
+              "assetId": "efd11047-14ba-4d92-b410-7d2e35df9029",
+              "crop": "left",
+              "motion": "tilt_up",
+              "motionStrength": 1.4,
+              "durationSeconds": 3,
+              "clipError": "fetch failed",
+              "clipErrorRenderer": "ai"
+            },
+            {
+              "id": "scene4-shot3",
+              "assetId": "2e48097a-e8f9-4902-8351-2b0d8788eeeb",
+              "crop": "detail",
+              "motion": "slow_pan_right",
+              "motionStrength": 1.3,
+              "durationSeconds": 3,
+              "clipError": "fetch failed",
+              "clipErrorRenderer": "ai"
+            }
+          ]
+        },
+        {
+          "id": "scene5",
+          "label": "Laundry Room",
+          "voiceover": "Convenient laundry facilities make chores easier.",
+          "caption": "Neat laundry closet with ample storage.",
+          "shots": [
+            {
+              "id": "scene5-shot1",
+              "assetId": "83d3c3d3-f681-4745-8b18-92e0fb15a138",
+              "crop": "full",
+              "motion": "push_in",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "clipError": "fetch failed",
+              "clipErrorRenderer": "ai"
+            }
+          ]
+        },
+        {
+          "id": "scene6",
+          "label": "Community Spaces",
+          "voiceover": "Enjoy family-friendly amenities right outside your door.",
+          "caption": "Kid-friendly splash pad for summer fun.",
+          "shots": [
+            {
+              "id": "scene6-shot1",
+              "assetId": "8eb91634-416d-4623-8d15-c585c99b1df8",
+              "crop": "full",
+              "motion": "dolly_through",
+              "motionStrength": 1.6,
+              "durationSeconds": 3,
+              "clipError": "fetch failed",
+              "clipErrorRenderer": "ai"
+            },
+            {
+              "id": "scene6-shot2",
+              "assetId": "8eb91634-416d-4623-8d15-c585c99b1df8",
+              "crop": "center",
+              "motion": "slow_pan_left",
+              "motionStrength": 1.4,
+              "durationSeconds": 3,
+              "clipError": "fetch failed",
+              "clipErrorRenderer": "ai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "020fd3b8-c7dd-46c4-8c07-14bef6fe93c8",
+      "name": "Variation 8",
+      "createdAt": "2026-05-28T20:19:53.366Z",
+      "targetSeconds": 30,
+      "hookLine": "Create lasting memories in your new home!",
+      "voiceStyle": "warm female narrator, brisk pace",
+      "closingCta": "Schedule your visit today!",
+      "scenes": [
+        {
+          "id": "scene1",
+          "label": "Exterior of the apartment complex",
+          "voiceover": "Welcome to a delightful community where your family can thrive.",
+          "caption": "A welcoming exterior view of the apartment complex.",
+          "shots": [
+            {
+              "id": "scene1-shot1",
+              "assetId": "0ccb7a1f-ed9e-4031-bac6-877d76a25cdc",
+              "crop": "full",
+              "motion": "tilt_down",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene1-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene1-shot2",
+              "assetId": "9ce7ed10-3d5a-4bf9-8cac-bbb3947ab341",
+              "crop": "center",
+              "motion": "slow_pan_left",
+              "motionStrength": 1.4,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene1-shot2-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene1-shot3",
+              "assetId": "8c3d7dff-0bc6-4a9e-a848-2aa8e4d9486a",
+              "crop": "detail",
+              "motion": "push_in",
+              "motionStrength": 1.6,
+              "durationSeconds": 2.5,
+              "aiClipFilename": "scene1-shot3-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene1.mp3",
+          "audioDurationSeconds": 4.49
+        },
+        {
+          "id": "scene2",
+          "label": "Living room area",
+          "voiceover": "Step inside to a spacious living room perfect for family gatherings.",
+          "caption": "Bright and open living room with cozy seating.",
+          "shots": [
+            {
+              "id": "scene2-shot1",
+              "assetId": "6cef39d6-efbe-42ec-b16e-bc8a8c10ae1c",
+              "crop": "full",
+              "motion": "dolly_through",
+              "motionStrength": 1.7,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene2-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene2-shot2",
+              "assetId": "f0aded4a-fe15-4d9c-8355-5309cd636904",
+              "crop": "left",
+              "motion": "slow_pan_right",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene2-shot2-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene2-shot3",
+              "assetId": "8eb91634-416d-4623-8d15-c585c99b1df8",
+              "crop": "detail",
+              "motion": "push_in",
+              "motionStrength": 1.6,
+              "durationSeconds": 2.5,
+              "aiClipFilename": "scene2-shot3-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene2.mp3",
+          "audioDurationSeconds": 4.25
+        },
+        {
+          "id": "scene3",
+          "label": "Modern kitchen",
+          "voiceover": "The kitchen features modern design and ample space for cooking together.",
+          "caption": "Bright kitchen with modern fixtures and plenty of room.",
+          "shots": [
+            {
+              "id": "scene3-shot1",
+              "assetId": "76740cb7-e76b-44b7-aa87-ce552d5500e9",
+              "crop": "full",
+              "motion": "dolly_through",
+              "motionStrength": 1.6,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene3-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene3-shot2",
+              "assetId": "4176ef56-3688-4e8a-81d9-7f5a8f46e9ed",
+              "crop": "center",
+              "motion": "tilt_up",
+              "motionStrength": 1.4,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene3-shot2-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene3-shot3",
+              "assetId": "cfa15e1c-d0b5-4471-9f45-4a07c7169d36",
+              "crop": "right",
+              "motion": "slow_pan_left",
+              "motionStrength": 1.5,
+              "durationSeconds": 2.5,
+              "aiClipFilename": "scene3-shot3-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene3.mp3",
+          "audioDurationSeconds": 4.46
+        },
+        {
+          "id": "scene4",
+          "label": "Cozy bedroom",
+          "voiceover": "Retreat to your cozy bedroom, a perfect sanctuary for rest.",
+          "caption": "Comfortable bedroom with a relaxing vibe.",
+          "shots": [
+            {
+              "id": "scene4-shot1",
+              "assetId": "2e48097a-e8f9-4902-8351-2b0d8788eeeb",
+              "crop": "full",
+              "motion": "push_in",
+              "motionStrength": 1.6,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene4-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene4-shot2",
+              "assetId": "efd11047-14ba-4d92-b410-7d2e35df9029",
+              "crop": "left",
+              "motion": "dolly_through",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene4-shot2-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene4-shot3",
+              "assetId": "2e48097a-e8f9-4902-8351-2b0d8788eeeb",
+              "crop": "detail",
+              "motion": "slow_pan_right",
+              "motionStrength": 1.4,
+              "durationSeconds": 2.5,
+              "aiClipFilename": "scene4-shot3-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene4.mp3",
+          "audioDurationSeconds": 4.7
+        },
+        {
+          "id": "scene5",
+          "label": "Laundry closet",
+          "voiceover": "Convenient laundry space makes chores easier and efficient.",
+          "caption": "Neat laundry closet for your convenience.",
+          "shots": [
+            {
+              "id": "scene5-shot1",
+              "assetId": "83d3c3d3-f681-4745-8b18-92e0fb15a138",
+              "crop": "full",
+              "motion": "push_in",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene5-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene5.mp3",
+          "audioDurationSeconds": 4.1
+        },
+        {
+          "id": "scene6",
+          "label": "Outdoor splash pad",
+          "voiceover": "Enjoy sunny days at the community splash pad, perfect for family fun.",
+          "caption": "Colorful splash pad for children to enjoy.",
+          "shots": [
+            {
+              "id": "scene6-shot1",
+              "assetId": "8eb91634-416d-4623-8d15-c585c99b1df8",
+              "crop": "full",
+              "motion": "tilt_down",
+              "motionStrength": 1.4,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene6-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene6-shot2",
+              "assetId": "8c3d7dff-0bc6-4a9e-a848-2aa8e4d9486a",
+              "crop": "detail",
+              "motion": "pull_back",
+              "motionStrength": 1.6,
+              "durationSeconds": 2.5,
+              "aiClipFilename": "scene6-shot2-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene6.mp3",
+          "audioDurationSeconds": 4.92
+        }
+      ]
+    },
+    {
+      "id": "39c3f2b0-f393-4797-abbd-da32e70154bb",
+      "name": "Variation 9",
+      "createdAt": "2026-05-28T20:54:51.183Z",
+      "targetSeconds": 30,
+      "hookLine": "Discover a home where your family can thrive!",
+      "voiceStyle": "warm female narrator, brisk pace",
+      "closingCta": "Schedule your visit today!",
+      "scenes": [
+        {
+          "id": "scene1",
+          "label": "Exterior View",
+          "voiceover": "Welcome to a community where families flourish, featuring vibrant splash pads for endless summer fun!",
+          "caption": "Colorful splash pad for family fun",
+          "shots": [
+            {
+              "id": "scene1-shot1",
+              "assetId": "8eb91634-416d-4623-8d15-c585c99b1df8",
+              "crop": "full",
+              "motion": "pull_back",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene1-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene1-shot2",
+              "assetId": "0ccb7a1f-ed9e-4031-bac6-877d76a25cdc",
+              "crop": "center",
+              "motion": "slow_pan_left",
+              "motionStrength": 1.4,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene1-shot2-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene1-shot3",
+              "assetId": "9ce7ed10-3d5a-4bf9-8cac-bbb3947ab341",
+              "crop": "full",
+              "motion": "dolly_through",
+              "motionStrength": 1.6,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene1-shot3-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene1.mp3",
+          "audioDurationSeconds": 7.34,
+          "captionWords": [
+            {
+              "word": "Welcome",
+              "start": 0.1125,
+              "end": 0.475
+            },
+            {
+              "word": "to",
+              "start": 0.475,
+              "end": 0.6125
+            },
+            {
+              "word": "a",
+              "start": 0.6125,
+              "end": 0.7000000000000001
+            },
+            {
+              "word": "community",
+              "start": 0.7125,
+              "end": 1.3375
+            },
+            {
+              "word": "where",
+              "start": 1.4625,
+              "end": 1.6875
+            },
+            {
+              "word": "families",
+              "start": 1.7,
+              "end": 2.3375
+            },
+            {
+              "word": "flourish",
+              "start": 2.3375,
+              "end": 3.0875
+            },
+            {
+              "word": "featuring",
+              "start": 3.3625,
+              "end": 3.8249999999999997
+            },
+            {
+              "word": "vibrant",
+              "start": 3.8375,
+              "end": 4.35
+            },
+            {
+              "word": "splash",
+              "start": 4.3625,
+              "end": 4.8625
+            },
+            {
+              "word": "pads",
+              "start": 4.8625,
+              "end": 5.325
+            },
+            {
+              "word": "for",
+              "start": 5.5375,
+              "end": 5.75
+            },
+            {
+              "word": "endless",
+              "start": 5.925,
+              "end": 6.2625
+            },
+            {
+              "word": "summer",
+              "start": 6.275,
+              "end": 6.550000000000001
+            },
+            {
+              "word": "fun",
+              "start": 6.55,
+              "end": 6.9624999999999995
+            }
+          ]
+        },
+        {
+          "id": "scene2",
+          "label": "Living Room",
+          "voiceover": "Step inside to a cozy living room designed for family gatherings and movie nights.",
+          "caption": "Spacious living room with cozy seating",
+          "shots": [
+            {
+              "id": "scene2-shot1",
+              "assetId": "6cef39d6-efbe-42ec-b16e-bc8a8c10ae1c",
+              "crop": "full",
+              "motion": "push_in",
+              "motionStrength": 1.6,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene2-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene2-shot2",
+              "assetId": "f0aded4a-fe15-4d9c-8355-5309cd636904",
+              "crop": "left",
+              "motion": "tilt_down",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene2-shot2-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene2-shot3",
+              "assetId": "8c3d7dff-0bc6-4a9e-a848-2aa8e4d9486a",
+              "crop": "right",
+              "motion": "slow_pan_right",
+              "motionStrength": 1.4,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene2-shot3-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene2.mp3",
+          "audioDurationSeconds": 5.59,
+          "captionWords": [
+            {
+              "word": "Step",
+              "start": 0.1,
+              "end": 0.375
+            },
+            {
+              "word": "inside",
+              "start": 0.375,
+              "end": 0.9
+            },
+            {
+              "word": "to",
+              "start": 0.9,
+              "end": 1.025
+            },
+            {
+              "word": "a",
+              "start": 1.025,
+              "end": 1.0999999999999999
+            },
+            {
+              "word": "cozy",
+              "start": 1.1,
+              "end": 1.5625
+            },
+            {
+              "word": "living",
+              "start": 1.575,
+              "end": 1.9375
+            },
+            {
+              "word": "room",
+              "start": 1.9375,
+              "end": 2.2375
+            },
+            {
+              "word": "designed",
+              "start": 2.325,
+              "end": 2.85
+            },
+            {
+              "word": "for",
+              "start": 2.85,
+              "end": 2.9875000000000003
+            },
+            {
+              "word": "family",
+              "start": 3,
+              "end": 3.4125
+            },
+            {
+              "word": "gatherings",
+              "start": 3.425,
+              "end": 4.1499999999999995
+            },
+            {
+              "word": "and",
+              "start": 4.2875,
+              "end": 4.4375
+            },
+            {
+              "word": "movie",
+              "start": 4.4375,
+              "end": 4.675
+            },
+            {
+              "word": "nights",
+              "start": 4.675,
+              "end": 5.2124999999999995
+            }
+          ]
+        },
+        {
+          "id": "scene3",
+          "label": "Kitchen",
+          "voiceover": "This modern kitchen is perfect for family meals, featuring sleek appliances and ample storage.",
+          "caption": "Modern kitchen for family cooking",
+          "shots": [
+            {
+              "id": "scene3-shot1",
+              "assetId": "76740cb7-e76b-44b7-aa87-ce552d5500e9",
+              "crop": "full",
+              "motion": "dolly_through",
+              "motionStrength": 1.7,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene3-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene3-shot2",
+              "assetId": "4176ef56-3688-4e8a-81d9-7f5a8f46e9ed",
+              "crop": "left",
+              "motion": "push_in",
+              "motionStrength": 1.6,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene3-shot2-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene3-shot3",
+              "assetId": "cfa15e1c-d0b5-4471-9f45-4a07c7169d36",
+              "crop": "detail",
+              "motion": "tilt_up",
+              "motionStrength": 1.5,
+              "durationSeconds": 2.5,
+              "aiClipFilename": "scene3-shot3-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene3.mp3",
+          "audioDurationSeconds": 6.89,
+          "captionWords": [
+            {
+              "word": "This",
+              "start": 0.1,
+              "end": 0.35
+            },
+            {
+              "word": "modern",
+              "start": 0.35,
+              "end": 0.725
+            },
+            {
+              "word": "kitchen",
+              "start": 0.725,
+              "end": 1.1375
+            },
+            {
+              "word": "is",
+              "start": 1.15,
+              "end": 1.2625
+            },
+            {
+              "word": "perfect",
+              "start": 1.2625,
+              "end": 1.8125
+            },
+            {
+              "word": "for",
+              "start": 1.825,
+              "end": 2.025
+            },
+            {
+              "word": "family",
+              "start": 2.025,
+              "end": 2.5625
+            },
+            {
+              "word": "meals",
+              "start": 2.575,
+              "end": 3.075
+            },
+            {
+              "word": "featuring",
+              "start": 3.475,
+              "end": 3.9
+            },
+            {
+              "word": "sleek",
+              "start": 3.9125,
+              "end": 4.275
+            },
+            {
+              "word": "appliances",
+              "start": 4.275,
+              "end": 5.112500000000001
+            },
+            {
+              "word": "and",
+              "start": 5.1875,
+              "end": 5.5875
+            },
+            {
+              "word": "ample",
+              "start": 5.6,
+              "end": 5.887499999999999
+            },
+            {
+              "word": "storage",
+              "start": 5.9,
+              "end": 6.525
+            }
+          ]
+        },
+        {
+          "id": "scene4",
+          "label": "Primary Bedroom",
+          "voiceover": "Retreat to your serene primary bedroom, a perfect sanctuary for relaxation.",
+          "caption": "Peaceful primary bedroom for restful nights",
+          "shots": [
+            {
+              "id": "scene4-shot1",
+              "assetId": "2e48097a-e8f9-4902-8351-2b0d8788eeeb",
+              "crop": "full",
+              "motion": "pull_back",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene4-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            },
+            {
+              "id": "scene4-shot2",
+              "assetId": "efd11047-14ba-4d92-b410-7d2e35df9029",
+              "crop": "left",
+              "motion": "tilt_down",
+              "motionStrength": 1.4,
+              "durationSeconds": 2.5,
+              "aiClipFilename": "scene4-shot2-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene4.mp3",
+          "audioDurationSeconds": 6.24,
+          "captionWords": [
+            {
+              "word": "Retreat",
+              "start": 0.0875,
+              "end": 0.6125
+            },
+            {
+              "word": "to",
+              "start": 0.625,
+              "end": 0.75
+            },
+            {
+              "word": "your",
+              "start": 0.75,
+              "end": 1
+            },
+            {
+              "word": "serene",
+              "start": 1.0125,
+              "end": 1.6875
+            },
+            {
+              "word": "primary",
+              "start": 1.775,
+              "end": 2.3375
+            },
+            {
+              "word": "bedroom",
+              "start": 2.3375,
+              "end": 2.8249999999999997
+            },
+            {
+              "word": "a",
+              "start": 3.2625,
+              "end": 3.3000000000000003
+            },
+            {
+              "word": "perfect",
+              "start": 3.3,
+              "end": 3.7874999999999996
+            },
+            {
+              "word": "sanctuary",
+              "start": 3.7875,
+              "end": 4.5875
+            },
+            {
+              "word": "for",
+              "start": 4.8375,
+              "end": 5.050000000000001
+            },
+            {
+              "word": "relaxation",
+              "start": 5.05,
+              "end": 5.8875
+            }
+          ]
+        },
+        {
+          "id": "scene5",
+          "label": "Laundry Room",
+          "voiceover": "Conveniently tucked away, the laundry room makes chores a breeze.",
+          "caption": "Neatly organized laundry space",
+          "shots": [
+            {
+              "id": "scene5-shot1",
+              "assetId": "83d3c3d3-f681-4745-8b18-92e0fb15a138",
+              "crop": "full",
+              "motion": "static",
+              "motionStrength": 1.2,
+              "durationSeconds": 2.5,
+              "aiClipFilename": "scene5-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene5.mp3",
+          "audioDurationSeconds": 4.61,
+          "captionWords": [
+            {
+              "word": "Conveniently",
+              "start": 0.1,
+              "end": 0.7875
+            },
+            {
+              "word": "tucked",
+              "start": 0.8,
+              "end": 1.1
+            },
+            {
+              "word": "away",
+              "start": 1.1125,
+              "end": 1.525
+            },
+            {
+              "word": "the",
+              "start": 1.925,
+              "end": 2.0375
+            },
+            {
+              "word": "laundry",
+              "start": 2.0375,
+              "end": 2.475
+            },
+            {
+              "word": "room",
+              "start": 2.4875,
+              "end": 2.7624999999999997
+            },
+            {
+              "word": "makes",
+              "start": 2.975,
+              "end": 3.2
+            },
+            {
+              "word": "chores",
+              "start": 3.2125,
+              "end": 3.5749999999999997
+            },
+            {
+              "word": "a",
+              "start": 3.575,
+              "end": 3.6125000000000003
+            },
+            {
+              "word": "breeze",
+              "start": 3.6125,
+              "end": 4.2375
+            }
+          ]
+        },
+        {
+          "id": "scene6",
+          "label": "Community Area",
+          "voiceover": "Explore the neighborhood parks where your family can create unforgettable memories together.",
+          "caption": "Nearby parks for family enjoyment",
+          "shots": [
+            {
+              "id": "scene6-shot1",
+              "assetId": "de3212d2-8788-4be5-834f-268e2ee4c0a6",
+              "crop": "full",
+              "motion": "pull_back",
+              "motionStrength": 1.5,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene6-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene6.mp3",
+          "audioDurationSeconds": 5.26,
+          "captionWords": [
+            {
+              "word": "Explore",
+              "start": 0.0875,
+              "end": 0.5
+            },
+            {
+              "word": "the",
+              "start": 0.5,
+              "end": 0.575
+            },
+            {
+              "word": "neighborhood",
+              "start": 0.575,
+              "end": 1.0125
+            },
+            {
+              "word": "parks",
+              "start": 1.0125,
+              "end": 1.4125
+            },
+            {
+              "word": "where",
+              "start": 1.475,
+              "end": 1.6125
+            },
+            {
+              "word": "your",
+              "start": 1.6125,
+              "end": 1.7125000000000001
+            },
+            {
+              "word": "family",
+              "start": 1.7125,
+              "end": 2.3
+            },
+            {
+              "word": "can",
+              "start": 2.3125,
+              "end": 2.4375
+            },
+            {
+              "word": "create",
+              "start": 2.45,
+              "end": 2.8625000000000003
+            },
+            {
+              "word": "unforgettable",
+              "start": 3.0625,
+              "end": 3.8875
+            },
+            {
+              "word": "memories",
+              "start": 3.8875,
+              "end": 4.3625
+            },
+            {
+              "word": "together",
+              "start": 4.3625,
+              "end": 4.8875
+            }
+          ]
+        },
+        {
+          "id": "scene7",
+          "label": "Closing Shot",
+          "voiceover": "This is more than a house; it's where your family can grow and thrive.",
+          "caption": "Your family's new beginning starts here!",
+          "shots": [
+            {
+              "id": "scene7-shot1",
+              "assetId": "dc4b0848-d6eb-444f-b9ac-98cd44e2d1d1",
+              "crop": "full",
+              "motion": "dolly_through",
+              "motionStrength": 1.6,
+              "durationSeconds": 3,
+              "aiClipFilename": "scene7-shot1-ai.mp4",
+              "estimatedCostUsd": 0.25
+            }
+          ],
+          "audioFilename": "scene7.mp3",
+          "audioDurationSeconds": 4.54,
+          "captionWords": [
+            {
+              "word": "This",
+              "start": 0.1,
+              "end": 0.3375
+            },
+            {
+              "word": "is",
+              "start": 0.3375,
+              "end": 0.4625
+            },
+            {
+              "word": "more",
+              "start": 0.4625,
+              "end": 0.75
+            },
+            {
+              "word": "than",
+              "start": 0.75,
+              "end": 0.8375
+            },
+            {
+              "word": "a",
+              "start": 0.85,
+              "end": 0.875
+            },
+            {
+              "word": "house",
+              "start": 0.8875,
+              "end": 1.45
+            },
+            {
+              "word": "it's",
+              "start": 1.825,
+              "end": 1.9124999999999999
+            },
+            {
+              "word": "where",
+              "start": 1.9125,
+              "end": 2
+            },
+            {
+              "word": "your",
+              "start": 2,
+              "end": 2.0875
+            },
+            {
+              "word": "family",
+              "start": 2.0875,
+              "end": 2.625
+            },
+            {
+              "word": "can",
+              "start": 2.625,
+              "end": 2.75
+            },
+            {
+              "word": "grow",
+              "start": 2.7625,
+              "end": 3.2625
+            },
+            {
+              "word": "and",
+              "start": 3.2625,
+              "end": 3.3625000000000003
+            },
+            {
+              "word": "thrive",
+              "start": 3.3625,
+              "end": 4.1625
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "60b2a383-9c32-4d7e-859c-0abc08a0ff32",
+      "name": "Variation 10",
+      "createdAt": "2026-06-27T12:30:06.107Z",
+      "targetSeconds": 30,
+      "hookLine": "Imagine your family enjoying everyday moments in this beautiful home!",
+      "voiceStyle": "warm female narrator, brisk pace",
+      "closingCta": "Schedule your visit today!",
+      "scenes": [
+        {
+          "id": "scene1",
+          "label": "Exterior View",
+          "voiceover": "Welcome to this charming multi-story apartment, where family memories await.",
+          "caption": "A welcoming apartment complex with a splash pad.",
+          "shots": [
+            {
+              "id": "scene1-shot1",
+              "assetId": "0ccb7a1f-ed9e-4031-bac6-877d76a25cdc",
+              "crop": "full",
+              "motion": "dolly_through",
+              "motionStrength": 1.5,
+              "durationSeconds": 3
+            },
+            {
+              "id": "scene1-shot2",
+              "assetId": "8eb91634-416d-4623-8d15-c585c99b1df8",
+              "crop": "left",
+              "motion": "slow_pan_left",
+              "motionStrength": 1.3,
+              "durationSeconds": 3
+            },
+            {
+              "id": "scene1-shot3",
+              "assetId": "9ce7ed10-3d5a-4bf9-8cac-bbb3947ab341",
+              "crop": "right",
+              "motion": "pull_back",
+              "motionStrength": 1.4,
+              "durationSeconds": 3
+            }
+          ]
+        },
+        {
+          "id": "scene2",
+          "label": "Living Room",
+          "voiceover": "Step inside the inviting living room, designed for family gatherings and cozy nights.",
+          "caption": "Spacious living area perfect for family gatherings.",
+          "shots": [
+            {
+              "id": "scene2-shot1",
+              "assetId": "6cef39d6-efbe-42ec-b16e-bc8a8c10ae1c",
+              "crop": "full",
+              "motion": "push_in",
+              "motionStrength": 1.6,
+              "durationSeconds": 3
+            },
+            {
+              "id": "scene2-shot2",
+              "assetId": "f0aded4a-fe15-4d9c-8355-5309cd636904",
+              "crop": "left",
+              "motion": "tilt_down",
+              "motionStrength": 1.5,
+              "durationSeconds": 3
+            },
+            {
+              "id": "scene2-shot3",
+              "assetId": "8c3d7dff-0bc6-4a9e-a848-2aa8e4d9486a",
+              "crop": "center",
+              "motion": "slow_pan_right",
+              "motionStrength": 1.4,
+              "durationSeconds": 3
+            }
+          ]
+        },
+        {
+          "id": "scene3",
+          "label": "Kitchen",
+          "voiceover": "This modern kitchen blends functionality with style, perfect for family meals and culinary adventures.",
+          "caption": "Modern kitchen with sleek appliances and space.",
+          "shots": [
+            {
+              "id": "scene3-shot1",
+              "assetId": "76740cb7-e76b-44b7-aa87-ce552d5500e9",
+              "crop": "full",
+              "motion": "dolly_through",
+              "motionStrength": 1.7,
+              "durationSeconds": 3
+            },
+            {
+              "id": "scene3-shot2",
+              "assetId": "4176ef56-3688-4e8a-81d9-7f5a8f46e9ed",
+              "crop": "right",
+              "motion": "push_in",
+              "motionStrength": 1.6,
+              "durationSeconds": 3
+            },
+            {
+              "id": "scene3-shot3",
+              "assetId": "cfa15e1c-d0b5-4471-9f45-4a07c7169d36",
+              "crop": "left",
+              "motion": "tilt_up",
+              "motionStrength": 1.5,
+              "durationSeconds": 3
+            }
+          ]
+        },
+        {
+          "id": "scene4",
+          "label": "Primary Bedroom",
+          "voiceover": "Relax in the spacious primary bedroom, your personal retreat after a busy day.",
+          "caption": "Bright bedroom with cozy decor and natural light.",
+          "shots": [
+            {
+              "id": "scene4-shot1",
+              "assetId": "2e48097a-e8f9-4902-8351-2b0d8788eeeb",
+              "crop": "full",
+              "motion": "push_in",
+              "motionStrength": 1.5,
+              "durationSeconds": 3
+            },
+            {
+              "id": "scene4-shot2",
+              "assetId": "efd11047-14ba-4d92-b410-7d2e35df9029",
+              "crop": "detail",
+              "motion": "tilt_down",
+              "motionStrength": 1.4,
+              "durationSeconds": 3
+            }
+          ]
+        },
+        {
+          "id": "scene5",
+          "label": "Laundry Room",
+          "voiceover": "And don’t forget the convenient laundry area, making chores a breeze.",
+          "caption": "Compact laundry closet for convenience.",
+          "shots": [
+            {
+              "id": "scene5-shot1",
+              "assetId": "83d3c3d3-f681-4745-8b18-92e0fb15a138",
+              "crop": "full",
+              "motion": "pull_back",
+              "motionStrength": 1.3,
+              "durationSeconds": 3
+            }
+          ]
+        },
+        {
+          "id": "scene6",
+          "label": "Community Space",
+          "voiceover": "Outside, enjoy the community splash pad, perfect for family fun on warm days.",
+          "caption": "Community splash pad for outdoor enjoyment.",
+          "shots": [
+            {
+              "id": "scene6-shot1",
+              "assetId": "8eb91634-416d-4623-8d15-c585c99b1df8",
+              "crop": "full",
+              "motion": "dolly_through",
+              "motionStrength": 1.6,
+              "durationSeconds": 3
+            },
+            {
+              "id": "scene6-shot2",
+              "assetId": "de3212d2-8788-4be5-834f-268e2ee4c0a6",
+              "crop": "top",
+              "motion": "slow_pan_right",
+              "motionStrength": 1.5,
+              "durationSeconds": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "activeBeatSheetId": "60b2a383-9c32-4d7e-859c-0abc08a0ff32",
+  "finalVideoFilename": "final-1780338712959.mp4",
+  "framingMode": "blur",
+  "ownerId": "u_soft-launch-tester"
+}
