@@ -14,7 +14,7 @@ function resolveFfmpegPath(): string {
   const provided = (ffmpegPathRaw as unknown as string | null) ?? "";
   if (provided && existsSync(provided)) return provided;
   const ext = process.platform === "win32" ? ".exe" : "";
-  const fallback = path.join(process.cwd(), "node_modules", "ffmpeg-static", `ffmpeg${ext}`);
+  const fallback = path.join(/*turbopackIgnore: true*/ process.cwd(), "node_modules", "ffmpeg-static", `ffmpeg${ext}`);
   if (existsSync(fallback)) return fallback;
   return "ffmpeg";
 }

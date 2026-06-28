@@ -2,7 +2,7 @@ import { promises as fs } from "fs";
 import path from "path";
 import { Beat, Property, beatsToScenes } from "./types";
 
-const DATA_DIR = path.join(process.cwd(), "data");
+const DATA_DIR = path.join(/*turbopackIgnore: true*/ process.cwd(), "data");
 const PROPERTIES_DIR = path.join(DATA_DIR, "properties");
 
 async function ensureDirs() {

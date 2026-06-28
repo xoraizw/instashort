@@ -19,14 +19,14 @@ function resolveFfmpegPath(): string {
   const provided = (ffmpegPathRaw as unknown as string | null) ?? "";
   if (provided && existsSync(provided)) return provided;
   const ext = process.platform === "win32" ? ".exe" : "";
-  const fallback = path.join(process.cwd(), "node_modules", "ffmpeg-static", `ffmpeg${ext}`);
+  const fallback = path.join(/*turbopackIgnore: true*/ process.cwd(), "node_modules", "ffmpeg-static", `ffmpeg${ext}`);
   if (existsSync(fallback)) return fallback;
   return "ffmpeg";
 }
 const FFMPEG_PATH = resolveFfmpegPath();
 
 // Bundled fonts — one TTF per (family, weight) we expose to the user.
-const FONTS_DIR = path.join(process.cwd(), "assets", "fonts");
+const FONTS_DIR = path.join(/*turbopackIgnore: true*/ process.cwd(), "assets", "fonts");
 function fontPathFor(s: CaptionSettings, italic = false): string {
   if (s.fontFamily === "bebas") {
     // Bebas Neue ships in a single weight; bold/italic toggles are no-ops.
@@ -104,7 +104,7 @@ const OUT_H = 960;
 const FPS = 24;
 
 // Hardcoded brand outro shown at the end of every property video.
-const OUTRO_LOGO_PATH = path.join(process.cwd(), "assets", "branding", "esperanza-logo.png");
+const OUTRO_LOGO_PATH = path.join(/*turbopackIgnore: true*/ process.cwd(), "assets", "branding", "esperanza-logo.png");
 const OUTRO_CROSSFADE = 0.8; // seconds of crossfade from last beat into the outro
 const OUTRO_PHONE_NUMBER = "(000) 000-0000"; // placeholder — update when real number is known
 // CTA narration spoken over the outro. Edge TTS Ava reads this; the result is
@@ -367,7 +367,7 @@ async function renderSceneSegment(
 // Synthesize (and cache to disk) the brand outro voiceover. Edge TTS is free,
 // but caching keeps the audio byte-identical across every produced video.
 async function getOrCreateOutroVoice(): Promise<{ path: string; durationSeconds: number }> {
-  const brandDir = path.join(process.cwd(), "storage", "_branding");
+  const brandDir = path.join(/*turbopackIgnore: true*/ process.cwd(), "public", "storage", "_branding");
   await fs.mkdir(brandDir, { recursive: true });
   const mp3Path = path.join(brandDir, "outro-voice.mp3");
   if (!existsSync(mp3Path)) {

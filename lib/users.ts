@@ -1,7 +1,7 @@
 import { promises as fs } from "fs";
 import path from "path";
 
-const USERS_DIR = path.join(process.cwd(), "data", "users");
+const USERS_DIR = path.join(/*turbopackIgnore: true*/ process.cwd(), "data", "users");
 
 // Offline build: no per-user cap on produced videos.
 // (The online build keeps this at 1 for the soft launch.)

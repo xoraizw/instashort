@@ -5,7 +5,7 @@ import path from "path";
 // pipeline (and from Vercel's CDN in the read-only demo deploy). That means we
 // never proxy media through an /api/file route — URLs like /storage/.../x.mp4
 // resolve straight to the static file.
-const STORAGE_DIR = path.join(process.cwd(), "public", "storage");
+const STORAGE_DIR = path.join(/*turbopackIgnore: true*/ process.cwd(), "public", "storage");
 
 export function rawDir(propertyId: string) {
   return path.join(STORAGE_DIR, "properties", propertyId, "raw");
