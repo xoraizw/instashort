@@ -12,7 +12,10 @@ import {
 import { shotClipCostForRenderer } from "@/lib/cost";
 
 export const runtime = "nodejs";
-export const maxDuration = 600;
+// Vercel Hobby plan caps maxDuration at 300s. Locally this route can run
+// longer (next dev ignores it), so the cap only bites in the demo deploy
+// where this route is unused anyway (read-only mode hides the trigger).
+export const maxDuration = 300;
 
 function shortError(err: unknown): string {
   const raw = err instanceof Error ? err.message : String(err);
